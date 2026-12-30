@@ -45,6 +45,7 @@ class AttachmentActivity : AppCompatActivity() {
     var openURL = ""
     private var isLoadingPdfUrl = false
     private var urlextension: String? = null
+    //broadcast
     private val receiver: BroadcastReceiver = object : BroadcastReceiver() {
         override fun onReceive(context: Context, intent: Intent) {
             val action = intent.action
