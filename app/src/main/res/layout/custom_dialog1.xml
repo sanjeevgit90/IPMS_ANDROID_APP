@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_color_list"
+    android:layout_margin="20dp"
+    android:padding="10dp">
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/bg_color_list">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:background="@color/colorWhite"
+        android:padding="@dimen/padding10"
+        android:orientation="vertical">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+       android:layout_marginRight="10dp"
+        android:layout_marginTop="10dp"
+        android:gravity="center">
+        <TextView
+            android:id="@+id/txt_nodata"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="WORK FLOW HOSTORY"
+            android:textStyle="bold"
+            android:layout_gravity="left|center_vertical"
+            android:textColor="@color/Button_Color_left"
+            android:textSize="@dimen/font_size14"/>
+        <TextView
+            android:id="@+id/txtCross"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="X"
+            android:textSize="@dimen/font_size19"
+            android:padding="@dimen/padding7"
+            android:layout_gravity="right"
+            android:textColor="@color/menu_red"
+            />
+    </FrameLayout>
+        <!--workflow history -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recycleviewsearch1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="visible">
+
+            </androidx.recyclerview.widget.RecyclerView>
+
+
+        </LinearLayout>
+        <!--workflow history-->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:orientation="vertical">
+        <TextView
+            android:id="@+id/txttitleapprovalstatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="APPROVAL STATUS"
+            android:textStyle="bold"
+
+            android:layout_gravity="left"
+            android:textColor="@color/Button_Color_left"
+            android:textSize="@dimen/font_size14"/>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                android:text="Status"
+                />
+            <include
+                layout="@layout/astrik"
+                android:visibility="visible"/>
+        </LinearLayout>
+        <RadioGroup
+            android:id="@+id/rdioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="vertical"
+            >
+
+            <RadioButton
+                android:id="@+id/rbtn_approve"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="APPROVED"
+                android:checked="true"
+                android:textColor="@color/black"
+                />
+            <RadioButton
+                android:id="@+id/rbtn_reject"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="REJECTED FOR AMENDMENT"
+                android:textColor="@color/black"/>
+            <RadioButton
+                android:id="@+id/rbtn_reject_for_cancel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="REJECTED FOR CANCEL"
+                android:textColor="@color/black"/>
+        </RadioGroup>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                android:text="Remarks"
+                />
+            <include
+                layout="@layout/astrik"
+                android:visibility="visible"/>
+
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+            <EditText
+                android:id="@+id/edt_remarks"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="5dp"
+                android:text=""
+                android:inputType="textAutoCorrect"
+                android:imeOptions="actionDone"
+                android:gravity="center_horizontal|start"
+                android:background="@drawable/sh_r_white"
+                android:lines="5"
+                android:minHeight="70dp"
+                android:maxHeight="150dp"/>
+        </LinearLayout>
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+            <TextView
+                android:id="@+id/selectuploadedFile"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="5dp"
+                android:layout_alignParentLeft="true"
+                android:text="Select Doc File"
+                android:visibility="gone"
+                android:gravity="center_horizontal"
+               android:layout_marginRight="@dimen/font_size19"
+                android:textColor="@color/black"
+                android:background="@drawable/sh_r_white"
+               />
+
+            <RelativeLayout
+                android:id="@+id/layout_notification"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <ImageView
+                    android:id="@+id/setuploadedFile"
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:layout_alignParentLeft="true"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/ic_image_black_24dp"
+                    android:adjustViewBounds="true"
+                    />
+                <ImageView android:id="@+id/imgRemove"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentLeft="true"
+                    android:visibility="gone"
+                    android:layout_alignTop="@+id/setuploadedFile"
+                    android:src="@drawable/ic_close_black_24dp"/>
+            </RelativeLayout>
+            <TextView
+                android:id="@+id/txtMenu"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="left"
+                android:layout_below="@+id/layout_notification"
+                android:text="Take Picture"
+                android:textColor="@color/colorPrimary"
+                android:textSize="14sp" />
+        </RelativeLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginTop="@dimen/padding5"
+            android:orientation="horizontal">
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight=".75"
+
+            android:gravity="center"
+            android:orientation="horizontal">
+
+
+
+        </LinearLayout>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1.25"
+                android:gravity="center"
+
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnCancel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:textColor="@color/colorWhite"
+                    android:text="CANCEL"
+                    android:layout_marginRight="@dimen/padding5"
+                    android:background="@color/Button_Color_right"/>
+
+                <Button
+                    android:id="@+id/btnSubmit"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:textColor="@color/colorWhite"
+                    android:layout_marginRight="@dimen/padding5"
+                    android:layout_marginLeft="@dimen/padding5"
+                    android:text="Submit"
+                    android:background="@color/Button_Color_left"/>
+
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </LinearLayout>
+
+    </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</RelativeLayout>

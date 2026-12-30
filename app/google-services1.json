@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "385827650720",
+    "firebase_url": "https://gsgipms.firebaseio.com",
+    "project_id": "gsgipms",
+    "storage_bucket": "gsgipms.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:385827650720:android:4b8e8bce163c971b",
+        "android_client_info": {
+          "package_name": "com.aurionpro.gsg_ipms"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "385827650720-e9ijcl7u1uuvn50ir90uiogmfv4klaqs.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aurionpro.gsg_ipms",
+            "certificate_hash": "b479f6818a53fc165d3675af248b3dfc0369ff27"
+          }
+        },
+        {
+          "client_id": "385827650720-5lp4r83nquf3tnsp6c2fsrjml5ljd35f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbbVE45sbeDwryyb8-cQ3wZmW1lOx0f2s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "385827650720-5lp4r83nquf3tnsp6c2fsrjml5ljd35f.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/colorWhite"
+    android:clickable="true">
+
+    <ProgressBar
+        android:id="@+id/progress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/colorWhite"
+        android:descendantFocusability="beforeDescendants"
+        android:focusableInTouchMode="true"
+        android:orientation="vertical"
+        android:visibility="visible">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="true"
+            android:orientation="vertical"
+            android:weightSum="10">
+
+            <LinearLayout
+                android:id="@+id/layout_filters"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+                android:layout_weight="4"
+                android:clipToPadding="true"
+                android:orientation="vertical">
+
+                <RadioGroup
+                    android:id="@+id/rdioGroup_proj_ven"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:layout_weight="4"
+                    android:background="@drawable/sh_r_white"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/rbtn_cat_wise"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="2"
+                        android:checked="true"
+                        android:gravity="center"
+                        android:padding="3dp"
+                        android:text="Project wise Count"
+                        android:textColor="@color/black" />
+
+                    <RadioButton
+                        android:id="@+id/rbtn_prod_wise"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="2"
+                        android:gravity="center"
+                        android:padding="3dp"
+                        android:text="Vender wise Count"
+
+                        android:textColor="@color/black" />
+                </RadioGroup>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="@dimen/padding3"
+                    android:gravity="center_vertical"
+                    android:weightSum="4">
+
+
+                   <!-- <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="@dimen/padding5"
+                        android:layout_weight="4"
+                        android:gravity="center_vertical">-->
+
+                        <TextView
+                            android:id="@+id/txt_fromdate"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/height_text"
+                            android:background="@drawable/spinner_bg"
+                            android:clickable="true"
+                            android:drawableRight="@drawable/date_icon"
+                            android:padding="@dimen/padding7"
+                            android:text="@string/From_Date"
+                            android:textColor="@color/black" />
+                   <!-- </LinearLayout>-->
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="@dimen/padding3"
+                    android:layout_weight="4"
+                    android:gravity="center_vertical">
+                   <!-- <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="@dimen/padding5"
+                        android:layout_weight="4"
+                        android:gravity="center_vertical">-->
+
+                        <TextView
+                            android:id="@+id/txt_todate"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/height_text"
+                            android:background="@drawable/spinner_bg"
+                            android:clickable="true"
+                            android:drawableRight="@drawable/date_icon"
+                            android:padding="@dimen/padding7"
+                            android:text="@string/To_Date"
+                            android:textColor="@color/black" />
+                  <!--  </LinearLayout>-->
+
+                </LinearLayout>
+
+                <!--gg-->
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="4"
+                    android:layout_marginTop="@dimen/padding3"
+                    android:layout_marginBottom="@dimen/padding3"
+                    android:orientation="horizontal">
+
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="2"
+                        android:gravity="center">
+
+                        <Button
+                            android:id="@+id/btnApply"
+                            android:layout_width="@dimen/width_btn"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/btn_bg_blue"
+                            android:padding="@dimen/padding5"
+                            android:text="Search"
+                            android:textColor="@color/colorWhite"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="2"
+                        android:gravity="center">
+
+                        <Button
+                            android:id="@+id/btnCancel"
+                            android:layout_width="@dimen/width_btn"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/sh_r_white1"
+                            android:padding="@dimen/padding5"
+                            android:text="Clear" />
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="6"
+                android:orientation="vertical"
+                android:visibility="visible">
+
+                <LinearLayout
+                    android:id="@+id/layout_sizeCount"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="6"
+                    android:orientation="vertical"
+                    android:visibility="visible">
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:padding="@dimen/padding5">
+
+                        <TextView
+                            android:id="@+id/txtsearchresult_size"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentLeft="true"
+                            android:text="size"
+                            android:textColor="@color/black" />
+                        <ImageView
+                            android:id="@+id/txtexport"
+                            android:layout_width="30dp"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentRight="true"
+                            android:layout_alignRight="@+id/title"
+
+                            android:layout_marginRight="5dp"
+                            app:srcCompat="@drawable/ic_excel"
+                            />
+                        <ImageView
+                            android:id="@+id/txtexportpdf"
+                            android:layout_width="30dp"
+                            android:layout_height="wrap_content"
+                            android:layout_alignRight="@+id/title"
+                            android:layout_toLeftOf="@+id/txtexport"
+                            android:layout_marginRight="5dp"
+                            app:srcCompat="@drawable/ic__pdf_black_24dp"
+                            />
+                        <!--<TextView
+                            android:id="@+id/txtexport"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentRight="true"
+                            android:drawableLeft="@drawable/ic_excel"
+                            android:drawablePadding="@dimen/padding5"
+                            android:paddingLeft="@dimen/padding5"
+                            android:paddingRight="@dimen/padding5"
+                            android:text="Export"
+                            android:textColor="@color/FAB_Search_Icon"
+                            android:textStyle="bold" />-->
+
+                    </RelativeLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@color/divider"
+                        android:orientation="horizontal"
+                        android:padding="5dp"
+                        android:weightSum="6">
+
+                        <TextView
+                            android:id="@+id/lblproject_vendor"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentLeft="true"
+                            android:layout_weight="2.5"
+                            android:text="Project Name"
+                            android:textColor="@color/black"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/lblcount"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentRight="true"
+                            android:layout_weight="1.5"
+                            android:text="Search Count"
+                            android:textColor="@color/black"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/lbltotalAmt"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentRight="true"
+                            android:layout_weight="2"
+                            android:gravity="center"
+                            android:text="Total Amt(₹)"
+                            android:textColor="@color/black"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/layout_list"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:visibility="visible">
+
+
+                        <androidx.recyclerview.widget.RecyclerView
+                            android:id="@+id/recycleviewsearch"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                        </androidx.recyclerview.widget.RecyclerView>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/layout_nodata_found"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:gravity="center_horizontal"
+                    android:orientation="horizontal"
+                    android:visibility="gone">
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/error_nodata_found" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:id="@+id/hidePopup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_gravity="bottom"
+        android:visibility="gone">
+
+        <include layout="@layout/salutation" />
+    </LinearLayout>
+</RelativeLayout>

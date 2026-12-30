@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/sh_r_b_orange"
+    android:layout_margin="5dp"
+    android:padding="5dp">
+    <!--<LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:layout_above="@+id/layoutbtn1"
+
+        android:padding="5dp"
+        android:orientation="vertical">-->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="5dp"
+        android:layout_above="@+id/layoutbtn1"
+        android:orientation="vertical">
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+       android:layout_marginRight="10dp"
+        android:layout_marginTop="5dp"
+        android:gravity="center">
+        <TextView
+            android:id="@+id/txtTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="View Assets"
+            android:textStyle="bold"
+            android:layout_gravity="center"
+            android:textColor="@color/header_orange"
+            android:textSize="@dimen/font_size16"/>
+       <!-- <TextView
+            android:id="@+id/txtCross"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="X"
+            android:padding="7dp"
+            android:clickable="true"
+            android:textSize="@dimen/font_size19"
+            android:layout_gravity="right"
+            android:textColor="@color/menu_red"
+            />-->
+    </FrameLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:padding="5dp"
+        android:orientation="vertical">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+
+        android:orientation="vertical">
+        <WebView
+            android:id="@+id/webview"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"></WebView>
+
+    </LinearLayout>
+
+    </LinearLayout>
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/layoutbtn1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_alignParentBottom="true">
+    <LinearLayout
+        android:id="@+id/layout_attachment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginBottom="@dimen/padding5"
+        android:layout_alignParentBottom="true">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Attachment"
+            android:layout_margin="@dimen/padding5"
+            android:textStyle="bold"
+            android:textColor="@color/Header_Color_left"/>
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_alignParentBottom="true">
+        <Button
+
+            android:id="@+id/btn_approve_reject"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/height_text"
+            android:layout_weight="4"
+            android:padding="5dp"
+            android:text="Approve/Reject"
+            android:textColor="@color/colorWhite"
+            android:background="@drawable/btn_bg_blue"
+            android:visibility="gone"
+            android:textSize="@dimen/font_size12"
+            />
+        <Button
+            android:id="@+id/btn_prsworkflowhistory"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/height_text"
+            android:layout_weight="4"
+            android:padding="5dp"
+            android:text="View WorkFlow "
+            android:textColor="@color/colorWhite"
+            android:background="@drawable/btn_bg_blue"
+            android:textSize="@dimen/font_size12"
+            />
+
+        <Button
+            android:id="@+id/txtCross"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/height_text"
+            android:layout_weight="4"
+            android:padding="10dp"
+            android:text="Close"
+            android:background="@drawable/btn_bg_white"
+            android:textColor="@color/black"
+            android:textSize="@dimen/font_size12"
+            />
+    </LinearLayout>
+    <!--<LinearLayout
+
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="4"
+
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btn_prsworkflowhistory"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/height_text"
+            android:padding="5dp"
+            android:text="View WorkFlow History"
+            android:textColor="@color/colorWhite"
+            android:background="@drawable/btn_bg_blue"
+            android:textSize="@dimen/font_size12"
+            />
+    </LinearLayout>
+        <LinearLayout
+
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="4"
+
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn_approve_reject"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/height_text"
+                android:padding="5dp"
+                android:text="Approve/Reject"
+                android:textColor="@color/colorWhite"
+                android:background="@drawable/btn_bg_blue"
+                android:textSize="@dimen/font_size12"
+                />
+        </LinearLayout>
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="4"
+        android:gravity="center">
+        <Button
+            android:id="@+id/txtCross"
+            android:layout_width="@dimen/width_btn"
+            android:layout_height="@dimen/height_text"
+            android:padding="10dp"
+            android:text="Close"
+            android:background="@drawable/btn_bg_white"
+            android:textColor="@color/colorPrimary"
+            android:textSize="@dimen/font_size12"
+             />
+    </LinearLayout>-->
+    </LinearLayout>
+
+</RelativeLayout>

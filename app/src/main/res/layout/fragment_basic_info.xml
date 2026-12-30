@@ -1,0 +1,557 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorWhite"
+    tools:context=".ui.manage_user.ui.BasicInfoFragment">
+
+    <LinearLayout
+        android:id="@+id/layout_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/primary_light700"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:inputType="textCapWords"
+            android:padding="@dimen/padding5"
+            android:text=""
+            android:textColor="@color/colorWhite"
+            android:textSize="@dimen/font_size15"
+            android:textStyle="bold"
+            android:visibility="visible" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/bottom_layout"
+        android:layout_below="@+id/layout_title"
+        android:scrollIndicators="right">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="@dimen/padding5">
+
+            <!--<LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <de.hdodenhof.circleimageview.CircleImageView xmlns:app="http://schemas.android.com/apk/res-auto"
+                    android:id="@+id/profile_image"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:layout_gravity="center"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/ic_account_circle_black_24dp"
+                    app:civ_border_color="#FFFFFF"
+                    app:civ_border_width="2dp" />
+            </LinearLayout>-->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:layout_marginLeft="@dimen/font_size10"
+                android:layout_marginTop="@dimen/padding5"
+                android:layout_marginRight="@dimen/font_size10"
+                android:alpha="1"
+                android:gravity="center_vertical">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:hintTextAppearance="@style/TextLabel">
+
+                    <EditText
+                        android:id="@+id/edt_firstName"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/height_text"
+                        android:hint="First Name *"
+                        android:imeOptions="actionNext"
+                        android:inputType="text|textCapWords"
+                        android:maxLines="1"
+                        android:padding="@dimen/font_size9"
+                        android:singleLine="true"
+                        android:text=""
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textCursorDrawable="@drawable/curser_shape"
+
+                        android:textSize="@dimen/font_size14" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:layout_marginLeft="@dimen/font_size10"
+                android:layout_marginTop="@dimen/padding5"
+                android:layout_marginRight="@dimen/font_size10"
+                android:alpha="1"
+                android:gravity="center_vertical">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:hintTextAppearance="@style/TextLabel">
+
+                    <EditText
+                        android:id="@+id/edt_lastName"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/height_text"
+                        android:hint="Last Name *"
+                        android:imeOptions="actionNext"
+                        android:inputType="text|textCapWords"
+                        android:maxLines="1"
+                        android:padding="@dimen/font_size9"
+                        android:singleLine="true"
+                        android:text=""
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textCursorDrawable="@drawable/curser_shape"
+                        android:textSize="@dimen/font_size14" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:layout_marginLeft="@dimen/font_size10"
+                android:layout_marginTop="@dimen/padding5"
+                android:layout_marginRight="@dimen/font_size10"
+                android:alpha="1"
+                android:gravity="center_vertical">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="5"
+                    app:hintTextAppearance="@style/TextLabel">
+
+                    <EditText
+                        android:id="@+id/edt_mobileNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:hint="Enter Mobile No. *"
+                        android:imeActionLabel="@string/action_sign_in_short"
+                        android:imeOptions="actionNext"
+                        android:inputType="number"
+                        android:maxLength="10"
+                        android:maxLines="1"
+                        android:padding="@dimen/font_size9"
+                        android:singleLine="true"
+                        android:text=""
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textCursorDrawable="@drawable/curser_shape"
+                        android:textSize="@dimen/font_size14" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:layout_marginLeft="@dimen/font_size10"
+                android:layout_marginTop="@dimen/padding5"
+                android:layout_marginRight="@dimen/font_size10"
+                android:alpha="1"
+                android:gravity="center_vertical">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="5"
+                    app:hintTextAppearance="@style/TextLabel">
+
+                    <EditText
+                        android:id="@+id/edt_gender"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Gender *"
+                        android:imeOptions="actionNext"
+                        android:inputType="none"
+                        android:drawableRight="@drawable/arrow"
+                        android:maxLines="1"
+                        android:padding="@dimen/font_size9"
+                        android:singleLine="true"
+                        android:text=""
+                        android:editable="false"
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textCursorDrawable="@drawable/curser_shape"
+                        android:textSize="@dimen/font_size14" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:layout_marginLeft="@dimen/font_size10"
+                android:layout_marginTop="@dimen/padding5"
+                android:layout_marginRight="@dimen/font_size10"
+                android:alpha="1"
+                android:gravity="center_vertical">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="5"
+                    app:hintTextAppearance="@style/TextLabel">
+
+                    <EditText
+                        android:id="@+id/edt_bloodGroup"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:drawableRight="@drawable/arrow"
+                        android:hint="Blood Group"
+                        android:imeActionLabel="@string/action_sign_in_short"
+                        android:imeOptions="actionNext"
+                        android:inputType="text"
+                        android:maxLines="1"
+                        android:maxLength="9"
+                        android:padding="@dimen/font_size9"
+                        android:singleLine="true"
+                        android:text=""
+
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textCursorDrawable="@drawable/curser_shape"
+                        android:textSize="@dimen/font_size14" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:layout_marginLeft="@dimen/font_size10"
+                android:layout_marginTop="@dimen/padding5"
+                android:layout_marginRight="@dimen/font_size10"
+                android:alpha="1"
+                android:gravity="center_vertical">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="5"
+                    app:hintTextAppearance="@style/TextLabel">
+
+                    <EditText
+                        android:id="@+id/edt_dob"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:drawableRight="@drawable/date_icon"
+                        android:editable="false"
+                        android:hint="Date of Birth *"
+                        android:imeOptions="actionNext"
+                        android:inputType="none"
+                        android:maxLines="1"
+                        android:padding="@dimen/font_size9"
+                        android:singleLine="true"
+                        android:text=""
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textCursorDrawable="@drawable/curser_shape"
+                        android:textSize="@dimen/font_size14" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:layout_marginLeft="@dimen/font_size10"
+                android:layout_marginTop="@dimen/padding5"
+                android:layout_marginRight="@dimen/font_size10"
+                android:alpha="1"
+                android:gravity="center_vertical">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="5"
+                    app:hintTextAppearance="@style/TextLabel">
+
+                    <EditText
+                        android:id="@+id/edt_emailid"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:hint="Email ID *"
+                        android:imeOptions="actionNext"
+                        android:inputType="textEmailAddress"
+                        android:maxLines="1"
+                        android:padding="@dimen/font_size9"
+                        android:singleLine="true"
+                        android:text=""
+
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textCursorDrawable="@drawable/curser_shape"
+                        android:textSize="@dimen/font_size14" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:layout_marginLeft="@dimen/font_size10"
+                android:layout_marginTop="@dimen/padding5"
+                android:layout_marginRight="@dimen/font_size10"
+                android:alpha="1"
+                android:gravity="center_vertical">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="5"
+                    app:hintTextAppearance="@style/TextLabel">
+
+                    <EditText
+                        android:id="@+id/edt_emergencyContactMobile"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Emergency Contact Mobile *"
+                        android:imeActionLabel="@string/action_sign_in_short"
+                        android:imeOptions="actionNext"
+                        android:inputType="number"
+                        android:maxLength="10"
+                        android:maxLines="1"
+                        android:padding="@dimen/font_size9"
+                        android:singleLine="true"
+                        android:text=""
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textCursorDrawable="@drawable/curser_shape"
+                        android:textSize="@dimen/font_size14" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:layout_marginLeft="@dimen/font_size10"
+                android:layout_marginTop="@dimen/padding5"
+                android:layout_marginRight="@dimen/font_size10"
+                android:alpha="1"
+                android:gravity="center_vertical">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="5"
+                    app:hintTextAppearance="@style/TextLabel">
+
+                    <EditText
+                        android:id="@+id/edt_emergencyContactPerson"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:hint="Emergency Contact Person *"
+                        android:imeOptions="actionNext"
+                        android:inputType="textCapWords"
+                        android:maxLines="1"
+                        android:padding="@dimen/font_size9"
+                        android:singleLine="true"
+                        android:text=""
+
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textCursorDrawable="@drawable/curser_shape"
+                        android:textSize="@dimen/font_size14" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:layout_marginLeft="@dimen/font_size10"
+                android:layout_marginTop="@dimen/padding5"
+                android:layout_marginRight="@dimen/font_size10"
+                android:alpha="1"
+                android:gravity="center_vertical">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="5"
+                    app:hintTextAppearance="@style/TextLabel">
+
+                    <EditText
+                        android:id="@+id/edt_address"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Address"
+                        android:imeOptions="actionNext"
+                        android:inputType="text"
+                        android:maxLines="1"
+                        android:padding="@dimen/font_size9"
+                        android:singleLine="true"
+                        android:text=""
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textCursorDrawable="@drawable/curser_shape"
+                        android:textSize="@dimen/font_size14" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:layout_marginLeft="@dimen/font_size10"
+                android:layout_marginTop="@dimen/padding5"
+                android:layout_marginRight="@dimen/font_size10"
+                android:alpha="1"
+                android:gravity="center_vertical">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="5"
+                    app:hintTextAppearance="@style/TextLabel">
+
+                    <EditText
+                        android:id="@+id/edt_state"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="@string/patient_state"
+                        android:imeOptions="actionNext"
+                        android:inputType="none"
+                        android:drawableRight="@drawable/arrow"
+                        android:maxLines="1"
+                        android:padding="@dimen/font_size9"
+                        android:singleLine="true"
+                        android:text=""
+                        android:editable="false"
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textCursorDrawable="@drawable/curser_shape"
+                        android:textSize="@dimen/font_size14" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:layout_marginLeft="@dimen/font_size10"
+                android:layout_marginTop="@dimen/padding5"
+                android:layout_marginRight="@dimen/font_size10"
+                android:alpha="1"
+                android:gravity="center_vertical">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="5"
+                    app:hintTextAppearance="@style/TextLabel">
+
+                    <EditText
+                        android:id="@+id/edt_district"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:imeOptions="actionNext"
+                        android:inputType="none"
+                        android:drawableRight="@drawable/arrow"
+                        android:maxLines="1"
+                        android:padding="@dimen/font_size9"
+                        android:singleLine="true"
+                        android:text=""
+                        android:hint="@string/patient_district"
+                        android:editable="false"
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textCursorDrawable="@drawable/curser_shape"
+                        android:textSize="@dimen/font_size14" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:layout_marginLeft="@dimen/font_size10"
+                android:layout_marginTop="@dimen/padding5"
+                android:layout_marginRight="@dimen/font_size10"
+                android:alpha="1"
+                android:gravity="center_vertical">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="5"
+                    app:hintTextAppearance="@style/TextLabel">
+
+                    <EditText
+                        android:id="@+id/edt_country"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Country"
+                        android:imeOptions="actionDone"
+                        android:inputType="text"
+                        android:maxLines="1"
+                        android:padding="@dimen/font_size9"
+                        android:singleLine="true"
+                        android:text="India"
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textCursorDrawable="@drawable/curser_shape"
+                        android:textSize="@dimen/font_size14" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:id="@+id/bottom_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:orientation="vertical"
+        android:padding="@dimen/padding5">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnSavePatientInfo"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/height_text"
+                android:background="@drawable/button_color_code"
+                android:padding="10dp"
+                android:text="Next"
+                android:textColor="@color/colorWhite"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/hidePopup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_gravity="bottom"
+        android:visibility="gone">
+
+        <include layout="@layout/salutation" />
+    </LinearLayout>
+</RelativeLayout>

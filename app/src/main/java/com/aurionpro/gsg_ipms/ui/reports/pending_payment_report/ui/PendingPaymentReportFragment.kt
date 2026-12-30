@@ -1,0 +1,488 @@
+package com.aurionpro.gsg_ipms.ui.reports.pending_payment_report.ui
+
+import android.annotation.SuppressLint
+import android.app.DatePickerDialog
+import android.content.Context
+import android.net.Uri
+import android.os.Bundle
+import android.util.Log
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import android.view.animation.*
+import android.view.inputmethod.InputMethodManager
+import android.widget.AbsListView
+import android.widget.AdapterView.OnItemClickListener
+import android.widget.ImageView
+import android.widget.LinearLayout
+import android.widget.ListView
+import androidx.lifecycle.ViewModelProvider
+import androidx.recyclerview.widget.LinearLayoutManager
+import androidx.recyclerview.widget.RecyclerView
+import com.aurionpro.gsg_ipms.R
+import com.aurionpro.gsg_ipms.adapter1.PendingPaymentReportAdapter
+import com.aurionpro.gsg_ipms.constant.Constant
+import com.aurionpro.gsg_ipms.databinding.FragmentPendingPaymentReportBinding
+import com.aurionpro.gsg_ipms.interfaces.CategoryItemClickListener
+import com.aurionpro.gsg_ipms.interfaces.OnFragmentCommunicator
+import com.aurionpro.gsg_ipms.model.report.PendingPaymentReportDto
+import com.aurionpro.gsg_ipms.ui.reports.pending_payment_report.data.response.PendingPaymentReportResultDto
+import com.aurionpro.gsg_ipms.model.spinnerDto
+import com.aurionpro.gsg_ipms.network.ApiHandler
+import com.aurionpro.gsg_ipms.network.ApiRequestReferralCode
+import com.aurionpro.gsg_ipms.network.retrofit.errorResponse.ErrorResponseCommonFile
+import com.aurionpro.gsg_ipms.ui.BaseFragment
+import com.aurionpro.gsg_ipms.ui.reports.pending_payment_report.data.request.PendingPaymentReportRequest
+import com.aurionpro.gsg_ipms.ui.reports.pending_payment_report.repository.PendingPaymentReportRepository
+import com.aurionpro.gsg_ipms.ui.reports.pending_payment_report.viewmodel.PendingPaymentReportViewModel
+import com.aurionpro.gsg_ipms.ui.reports.pending_payment_report.viewmodel.PendingPaymentReportViewModelProviderFactory
+import com.aurionpro.gsg_ipms.utility.Resource1
+import com.aurionpro.gsg_ipms.utility.SharedPreferenceManager
+import com.aurionpro.gsg_ipms.utility.Utility
+import com.aurionpro.gsg_ipms.utility.Utility.currentDate
+import com.aurionpro.gsg_ipms.utility.Utility.hideOverlay
+import com.aurionpro.gsg_ipms.utility.Utility.hideSoftKeyboard
+import com.aurionpro.gsg_ipms.utility.Utility.showToastOverlay
+import com.aurionpro.gsg_ipms.utility.Validate
+import com.google.android.material.snackbar.Snackbar
+import com.google.gson.Gson
+import com.google.gson.JsonIOException
+import com.google.gson.reflect.TypeToken
+import org.json.JSONArray
+import org.json.JSONException
+import org.json.JSONObject
+import java.util.*
+
+class PendingPaymentReportFragment : BaseFragment(), View.OnClickListener, CategoryItemClickListener {
+
+    private var mParam1: String? = null
+    private var mParam2: String? = null
+    var salutationList = ArrayList<String>()
+    var spinnerList = ArrayList<spinnerDto>()
+
+    //    private var txt_tilldate: TextView? = null
+//    private var listView: ListView? = null
+//    private var hidePopup: LinearLayout? = null
+//    private var layout_filters: LinearLayout? = null
+//    private val layout_list: LinearLayout? = null
+//    private var layout_nodata_found: LinearLayout? = null
+//    private var layout_sizeCount: LinearLayout? = null
+//    private var btnApply: Button? = null
+    private var sharedPreferenceManager: SharedPreferenceManager? = null
+
+    //    private var recycleviewsearch: RecyclerView? = null
+    private var mAdapter: PendingPaymentReportAdapter? = null
+    private var postatusCountResultDtoList: MutableList<PendingPaymentReportResultDto>? = null
+    private var manager: LinearLayoutManager? = null
+
+    //    private var progress: ProgressBar? = null
+    private var isScrolling = false
+
+    //    private var txtsearchresult_size /*popup_header*/: TextView? = null
+//    private var cancel: ImageView? = null
+//    private var confirm: ImageView? = null
+    private var currentItem = 0
+    private var TotalItem = 0
+    private var scrolloutItem = 0
+
+    // private EditText edt_purchase_order_no;
+    private var PageNo = 1
+    private var searchCount = 1
+    private var Total_page = 0
+    private var selectedListItem = ""
+    private var selectedListItem1: spinnerDto? = null
+
+    //ConsumerProfile consumerProfile;
+    var bottomDown: Animation? = null
+    private var mListener: OnFragmentInteractionListener? = null
+    private lateinit var pendingPaymentReportViewModel: PendingPaymentReportViewModel
+	private lateinit var binding: FragmentPendingPaymentReportBinding
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        if (arguments != null) {
+            mParam1 = requireArguments().getString(ARG_PARAM1)
+            mParam2 = requireArguments().getString(ARG_PARAM2)
+        }
+    }
+
+    override fun onCreateView(inflater: LayoutInflater, container: ViewGroup?,
+                              savedInstanceState: Bundle?): View? {
+        // Inflate the layout for this fragment
+      binding = FragmentPendingPaymentReportBinding.inflate(layoutInflater,container,false)
+        sharedPreferenceManager = SharedPreferenceManager.instance
+        bottomDown = AnimationUtils.loadAnimation(activity, R.anim.bottom_down)
+        return binding.root
+    }
+
+    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+        super.onViewCreated(view, savedInstanceState)
+        initView()
+    }
+
+    @SuppressLint("WrongConstant")
+    private fun initView() {
+
+    binding.txtTilldate!!.setOnClickListener(this)
+		binding. btnApply!!.setOnClickListener(this)
+    requireActivity().findViewById<ImageView>(R.id.cancel)!!.setOnClickListener(this)
+		requireActivity().findViewById<ImageView>(R.id.confirm)!!.setOnClickListener(this)
+
+        initLayout()
+        manager = LinearLayoutManager(activity, LinearLayout.VERTICAL, false)
+       binding.recycleviewsearch!!.layoutManager = manager
+        list
+		
+		binding.recycleviewsearch!!.addOnScrollListener(object : RecyclerView.OnScrollListener() {
+            override fun onScrollStateChanged(recyclerView: RecyclerView, newState: Int) {
+                super.onScrollStateChanged(recyclerView, newState)
+                if (newState == AbsListView.OnScrollListener.SCROLL_STATE_TOUCH_SCROLL) {
+                    isScrolling = true
+                }
+            }
+
+            override fun onScrolled(recyclerView: RecyclerView, dx: Int, dy: Int) {
+                super.onScrolled(recyclerView, dx, dy)
+                currentItem = manager!!.childCount //visible item
+                mAdapter!!.itemCount
+                TotalItem = manager!!.itemCount //total item
+                scrolloutItem = manager!!.findFirstVisibleItemPosition() //scrolled out item
+                if (isScrolling && currentItem + scrolloutItem == TotalItem) {
+                    isScrolling = false
+                    if (PageNo < Total_page) {
+                        PageNo = PageNo + 1
+                        ///  fetchdeta();
+                    }
+                }
+            }
+        })
+        requireActivity().findViewById<ListView>(R.id.popup_list)!!.onItemClickListener = OnItemClickListener { parent, view, position, id -> }
+        val pendingPaymentReportRepository = PendingPaymentReportRepository(requireActivity())
+        val pendingPaymentReportViewModelProviderFactory = PendingPaymentReportViewModelProviderFactory(requireActivity(), pendingPaymentReportRepository)
+        pendingPaymentReportViewModel = ViewModelProvider(this, pendingPaymentReportViewModelProviderFactory).get(PendingPaymentReportViewModel::class.java)
+
+        val jsonObject = ApiHandler.PendingPaymentReportInput(PageNo, Constant.PAGE_SIZE, currentDate())
+//        instance.postServerJsonResponse(Request.Method.POST, activity, ApiRequestReferralCode.REPORT_PENDING_PAYMENT, "", jsonObject, onFragmentCommunicator, fragmentManager)
+
+        val obj = Gson().fromJson(jsonObject.toString(), PendingPaymentReportRequest::class.java)
+        pendingPaymentReportViewModel.callPendingPaymentApi(PageNo, Constant.PAGE_SIZE, obj)
+
+        pendingPaymentReportViewModel.getCommon().observe(viewLifecycleOwner) { response ->
+            when (response) {
+                is Resource1.Success -> {
+                    if (response.data?.api == ApiRequestReferralCode.REPORT_PENDING_PAYMENT) {
+                        val list = response.data?.response
+                        if (list != null) {
+
+                          binding.layoutSizeCount!!.visibility = View.VISIBLE
+							binding.layoutNodataFound!!.visibility = View.GONE
+
+                            pendingPaymentReportList11 = list.content
+                            searchCount = pendingPaymentReportList11.size
+                            Total_page = searchCount / Constant.PAGE_SIZE + 1
+							binding.txtsearchresultSize!!.text = Constant.total_count + searchCount
+
+                            if (pendingPaymentReportList11.isNotEmpty()) {
+                                postatusCountResultDtoList!!.addAll(pendingPaymentReportList11)
+                            }
+                            if (postatusCountResultDtoList!!.size > 0) {
+                                searchCount = postatusCountResultDtoList!!.size
+                                Total_page = searchCount / Constant.PAGE_SIZE + 1
+								binding.txtsearchresultSize!!.text = Constant.total_count + searchCount
+                                mAdapter!!.notifyDataSetChanged()
+                            } else {
+								binding.txtsearchresultSize!!.text = Constant.total_count + searchCount
+                                binding.layoutFilters!!.visibility = View.VISIBLE
+                                binding.layoutSizeCount!!.visibility = View.GONE
+                               binding.recycleviewsearch!!.isEnabled = false
+                                binding.layoutNodataFound!!.visibility = View.VISIBLE
+                            }
+                        }
+                    }
+                    hideOverlay(requireActivity().supportFragmentManager)
+                }
+                is Resource1.Error -> {
+                    hideOverlay(requireActivity().supportFragmentManager)
+                    Log.d("TAG", "initView: ${response.message}")
+                    ErrorResponseCommonFile(requireActivity(), response.errorData, response.message, requireActivity().supportFragmentManager)
+                }
+                is Resource1.Loading -> {
+                    Utility.showOverlay(requireActivity().supportFragmentManager)
+                }
+            }
+        }
+    }
+
+    private val list: Unit
+        private get() {
+            postatusCountResultDtoList = ArrayList()
+            mAdapter = PendingPaymentReportAdapter(requireActivity(), postatusCountResultDtoList!!, this)
+			binding.recycleviewsearch!!.adapter = mAdapter
+            mAdapter!!.notifyDataSetChanged()
+        }
+
+    override fun onDetach() {
+        super.onDetach()
+        mListener = null
+    }
+
+    override fun onClick(view: View) {
+        when (view.id) {
+            R.id.btnApply -> {
+                postatusCountResultDtoList = null
+                postatusCountResultDtoList = ArrayList()
+                PageNo = 1
+                Total_page = 1
+                if (!binding.txtTilldate!!.text.toString().equals("Till Date", ignoreCase = true)) {
+                    list
+                    val jsonObject = ApiHandler.PendingPaymentReportInput(PageNo, Constant.PAGE_SIZE, binding.txtTilldate!!.text.toString())
+//                    instance.postServerJsonResponse(Request.Method.POST, activity, ApiRequestReferralCode.REPORT_PENDING_PAYMENT, "", jsonObject, onFragmentCommunicator, fragmentManager)
+
+                    val obj = Gson().fromJson(jsonObject.toString(), PendingPaymentReportRequest::class.java)
+                    pendingPaymentReportViewModel.callPendingPaymentApi(PageNo, Constant.PAGE_SIZE, obj)
+
+                } else {
+                    hideSoftKeyboard(activity)
+                    val snackbar1 = Snackbar.make(view, "Select Date First", Snackbar.LENGTH_SHORT)
+                    snackbar1.show()
+                }
+            }
+            R.id.cancel -> {
+                setEnabled()
+                selectedListItem = ""
+                selectedListItem1 = null
+               binding.hidePopup!!.startAnimation(bottomDown)
+              binding.hidePopup!!.visibility = View.INVISIBLE
+            }
+            R.id.confirm -> {
+                setEnabled()
+                if (Validate.notEmpty(selectedListItem) || selectedListItem1 != null) {
+                }
+                binding.hidePopup!!.startAnimation(bottomDown)
+                binding.hidePopup!!.visibility = View.INVISIBLE
+            }
+            R.id.txt_tilldate -> {
+                hideKeyboard()
+                val mYear1: Int
+                val mMonth1: Int
+                val mDay1: Int
+
+                // Get Current Date
+                val c1 = Calendar.getInstance()
+                mYear1 = c1[Calendar.YEAR]
+                mMonth1 = c1[Calendar.MONTH]
+                mDay1 = c1[Calendar.DAY_OF_MONTH]
+                //////
+                val datePickerDialog2 = DatePickerDialog(requireActivity(), R.style.DatePickerTheme, { datePicker, year, monthOfYear, dayOfMonth ->
+                    val entereddob = dayOfMonth.toString() + "/" + (monthOfYear + 1) + "/" + year /*format2LenStr(dayOfMonth)*/
+                 binding.txtTilldate!!.text = entereddob
+					binding.txtTilldate!!.error = null
+                }, mYear1, mMonth1, mDay1)
+                datePickerDialog2.show()
+            }
+        }
+    }
+
+    var pendingPaymentReportDto: PendingPaymentReportDto? = null
+
+    // POAmendmentDto poAmendmentDto;
+    var pendingPaymentReportList11: List<PendingPaymentReportResultDto> = ArrayList()
+    var onFragmentCommunicator: OnFragmentCommunicator = object : OnFragmentCommunicator {
+        override fun OnCommunicator(api: ApiRequestReferralCode?, response_info: String?, jsonArray: JSONArray?, jobject: JSONObject?) {
+            when (api) {
+                ApiRequestReferralCode.REPORT_PENDING_PAYMENT -> try {
+                    //if (jobject.getString(ApiConstant.STATUS).equalsIgnoreCase("SUCCESS")) {
+                 binding.layoutSizeCount!!.visibility = View.VISIBLE
+                    binding.layoutNodataFound!!.visibility = View.GONE
+                    /*  Gson gson = new Gson();
+                            pendingPaymentReportDto = gson.fromJson(String.valueOf(jobject), PendingPaymentReportDto.class);
+                           */
+                    val gson = Gson()
+                    val userListType = object : TypeToken<ArrayList<PendingPaymentReportResultDto?>?>() {}.type
+                    pendingPaymentReportList11 = gson.fromJson(jsonArray.toString(), userListType)
+                    searchCount = pendingPaymentReportList11.size
+                    Total_page = searchCount / Constant.PAGE_SIZE + 1
+                   binding.txtsearchresultSize!!.text = Constant.total_count + searchCount
+                    //List<PendingPaymentReportResultDto> pendingPaymentReportResultDtos = pendingPaymentReportDto.getSearchResults();
+                    if (pendingPaymentReportList11.size > 0) {
+                        postatusCountResultDtoList!!.addAll(pendingPaymentReportList11)
+                    }
+                    if (postatusCountResultDtoList!!.size > 0) {
+                        //postatusCountResultDtoList.addAll(pendingPaymentReportList11);
+                        searchCount = postatusCountResultDtoList!!.size
+                        Total_page = searchCount / Constant.PAGE_SIZE + 1
+						binding.txtsearchresultSize!!.text = Constant.total_count + searchCount
+                        mAdapter!!.notifyDataSetChanged()
+                    } else {
+						binding.txtsearchresultSize!!.text = Constant.total_count + searchCount
+                        binding.layoutFilters!!.visibility = View.VISIBLE
+                        // layout_list.setVisibility(View.GONE);
+                        binding.layoutSizeCount!!.visibility = View.GONE
+                       binding.recycleviewsearch!!.isEnabled = false
+                        binding.layoutNodataFound!!.visibility = View.VISIBLE
+                    }
+                    /* } else {
+
+                        }*/
+                } catch (e: JsonIOException) {
+                    hideOverlay(fragmentManager)
+                } catch (e: Exception) {
+                    e.printStackTrace()
+                }
+				
+				else -> {}
+			}
+        }
+
+        ///Error
+        override fun OnComminicateErrorListner(api: ApiRequestReferralCode?, jsonObject: JSONObject?, error: String?) {
+            try {
+                if (jsonObject!!.has("status")) {
+                    if (jsonObject.has("message")) {
+                        showToastOverlay(requireActivity().supportFragmentManager, jsonObject.getString("message"), R.mipmap.error_icon)
+                    }
+                } else if (jsonObject.has("statusCode")) {
+                    val jsonArray = JSONArray(jsonObject.getString("errorDetail"))
+                    if (jsonArray is JSONArray) {
+                        var errors = ""
+                        for (i in 0 until jsonArray.length()) {
+                            errors += jsonArray[i].toString()
+                        }
+                        showToastOverlay(requireActivity().supportFragmentManager, errors, R.mipmap.error_icon)
+                    } else {
+                        showToastOverlay(requireActivity().supportFragmentManager, jsonObject.getString("errorDetail"), R.mipmap.error_icon)
+                    }
+                } else {
+                    showToastOverlay(requireActivity().supportFragmentManager, error, R.mipmap.error_icon)
+                }
+            } catch (e: JSONException) {
+                e.printStackTrace()
+            }
+        } /*  @Override
+        public void OnComminicateErrorListner(ApiRequestReferralCode api, String error) {
+            switch (api) {
+
+                case REPORT_GETAPPROVAL_COUNT:
+                    Utility.hideOverlay(context.getSupportFragmentManager());
+                    Utility.showToastOverlay(context.getSupportFragmentManager(), error, R.mipmap.error_icon);
+                    break;
+
+                case GETPURCHASEORDERINFO:
+                    Utility.hideOverlay(context.getSupportFragmentManager());
+                    Utility.showToastOverlay(context.getSupportFragmentManager(), error, R.mipmap.error_icon);
+                    break;
+                case ERROR:
+                    Utility.showToastOverlay(context.getSupportFragmentManager(), error, R.mipmap.error_icon);
+                    break;
+
+
+            }
+        }*/
+    }
+
+    private fun setEnabled() {
+        //txt_workflow.setEnabled(true);
+        //  txt_dept.setEnabled(true);
+        // txt_project_Name.setEnabled(true);
+        // txt_Vender.setEnabled(true);
+        // edt_purchase_order_no.setEnabled(true);
+    }
+
+    private fun setDisabled() {
+        //  txt_workflow.setEnabled(false);
+        // txt_dept.setEnabled(false);
+        //  txt_project_Name.setEnabled(false);
+        // txt_Vender.setEnabled(false);
+        //  edt_purchase_order_no.setEnabled(false);
+    }
+
+    private fun initLayout() {
+        val set = AnimationSet(true)
+        var animation: Animation = AlphaAnimation(0.0f, 1.0f)
+        animation.duration = 300
+        set.addAnimation(animation)
+        animation = TranslateAnimation(
+                Animation.RELATIVE_TO_SELF, 0.0f, Animation.RELATIVE_TO_SELF, 0.0f,
+                Animation.RELATIVE_TO_SELF, 1.0f, Animation.RELATIVE_TO_SELF, 0.0f
+        )
+        animation.setDuration(500)
+        set.addAnimation(animation)
+        val controller = LayoutAnimationController(set, 0.5f)
+		binding.recycleviewsearch!!.layoutAnimation = controller
+    }
+
+    fun hideKeyboard() {
+        val view = requireActivity().currentFocus
+        if (view != null) {
+            val imm = requireContext().getSystemService(Context.INPUT_METHOD_SERVICE) as InputMethodManager
+            imm.hideSoftInputFromWindow(view.windowToken, 0)
+        }
+    }
+
+    /*private void viewPdf() {
+        try {
+
+            // String dir = Environment.getExternalStorageDirectory().getAbsolutePath()+"/ss";
+            File dir = new File(context.getExternalFilesDir(Environment.DIRECTORY_DOCUMENTS), "ss");
+            //File dir = new File(context.getDir(Environment.DIRECTORY_DOCUMENTS , Context.MODE_PRIVATE), "ss");
+            File myFile = new File(dir, "pdfname.pdf");
+
+
+            Intent intent = new Intent(Intent.ACTION_VIEW);
+            Uri apkURI = FileProvider.getUriForFile(context, context.getApplicationContext().getPackageName() + ".provider", myFile */
+    /*myFile*/ /*);
+            intent.setDataAndType(apkURI, "application/pdf");
+
+            intent.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+            intent.addFlags(Intent.FLAG_ACTIVITY_NO_HISTORY);
+            startActivity(intent);
+        } catch (Exception e) {
+            Log.v("error", e.getMessage());
+            //java.lang.IllegalArgumentException: Failed to find configured root that contains /data/data/com.aurionpro.gsg_ipms/app_Pictures/SIAS/REPORT_PRODUCT/myname1.pdf
+        }
+
+    }*/
+    override fun onCategoryClicked(status: String?, param: String?) {}
+    override fun onItemAction(masterSearch: Any?) {
+        // custom dialog
+    }
+    ///======================================================================================================>
+    /**
+     * This interface must be implemented by activities that contain this
+     * fragment to allow an interaction in this fragment to be communicated
+     * to the activity and potentially other fragments contained in that
+     * activity.
+     *
+     *
+     * See the Android Training lesson [Communicating with Other Fragments](http://developer.android.com/training/basics/fragments/communicating.html) for more information.
+     */
+    interface OnFragmentInteractionListener {
+        // TODO: Update argument type and name
+        fun onFragmentInteraction(uri: Uri?)
+    }
+
+    companion object {
+        // the fragment initialization parameters, e.g. ARG_ITEM_NUMBER
+        private const val ARG_PARAM1 = "param1"
+        private const val ARG_PARAM2 = "param2"
+        private const val REQUEST_ID_MULTIPLE_PERMISSIONS = 201
+
+        /**
+         * Use this factory method to create a new instance of
+         * this fragment using the provided parameters.
+         *
+         * @param param1 Parameter 1.
+         * @param param2 Parameter 2.
+         * @return A new instance of fragment PurchaseOrderFragment.
+         */
+        // TODO: Rename and change types and number of parameters
+        fun newInstance(param1: String?, param2: String?): PendingPaymentReportFragment {
+            val fragment = PendingPaymentReportFragment()
+            val args = Bundle()
+            args.putString(ARG_PARAM1, param1)
+            args.putString(ARG_PARAM2, param2)
+            fragment.arguments = args
+            return fragment
+        }
+    }
+}

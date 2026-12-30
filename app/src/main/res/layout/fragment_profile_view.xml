@@ -1,0 +1,1622 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/bottom_layout"
+        android:scrollIndicators="right">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/colorDivider"
+            android:orientation="vertical"
+            android:paddingBottom="@dimen/padding5">
+
+            <RelativeLayout
+                android:id="@+id/layout_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="visible">
+
+                <LinearLayout
+                    android:id="@+id/bg1"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:background="@drawable/profile_bg1"
+                    android:orientation="horizontal"></LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/bg2"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:layout_below="@+id/bg1"
+                    android:background="@drawable/profile_bg2"
+                    android:orientation="horizontal"></LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="@dimen/padding20">
+                   <!-- <ImageView
+                        android:id="@+id/profile_image"
+                        android:layout_width="100dp"
+                        android:layout_height="100dp"
+                        android:layout_gravity="center"
+                        android:scaleType="centerCrop"
+                       />-->
+
+                  <de.hdodenhof.circleimageview.CircleImageView
+                        android:id="@+id/profile_image"
+                        android:layout_width="100dp"
+                        android:layout_height="100dp"
+                        android:layout_gravity="center"
+                        android:scaleType="centerCrop"
+                        app:civ_border_color="#FFFFFF"
+                        app:civ_border_width="1dp"
+                        app:srcCompat="@drawable/ic_account_profile_36dp" />
+-->
+                    <TextView
+                        android:id="@+id/txtfullname"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:gravity="center"
+                        android:text=""
+                        android:textColor="@color/black"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/txtDesignation"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:gravity="center"
+                        android:text=""
+                        android:textColor="@color/black" />
+                </LinearLayout>
+
+            </RelativeLayout>
+
+            <!-- <RelativeLayout
+                 android:layout_width="match_parent"
+                 android:layout_height="wrap_content"
+                 android:background="@color/colorWhite"
+                 android:layout_marginRight="@dimen/padding10"
+                 android:layout_marginLeft="@dimen/padding10">
+
+                 <LinearLayout
+                     android:layout_width="match_parent"
+                     android:layout_height="wrap_content"
+                     android:layout_toLeftOf="@+id/icon_name"
+                     android:layout_marginLeft="@dimen/padding10"
+                     android:orientation="vertical">
+
+                     <TextView
+                         android:id="@+id/lbl_firstname"
+                         android:layout_width="match_parent"
+                         android:layout_height="wrap_content"
+                         android:layout_marginLeft="@dimen/padding10"
+                         android:layout_marginTop="@dimen/padding10"
+                         android:layout_marginEnd="@dimen/padding5"
+                         android:layout_marginBottom="@dimen/padding5"
+                         android:layout_toLeftOf="@+id/icon_name"
+                         android:text="First Name"
+                         android:textColor="@color/secondary_text"
+                         android:textSize="@dimen/font_size12" />
+
+                     <EditText
+                         android:id="@+id/txt1_firstName"
+                         android:layout_width="match_parent"
+                         android:layout_height="wrap_content"
+                         android:layout_below="@+id/lbl_name"
+                         android:layout_marginLeft="@dimen/padding10"
+                         android:layout_marginTop="@dimen/padding5"
+                         android:layout_marginEnd="@dimen/padding5"
+                         android:layout_marginBottom="@dimen/padding10"
+                         android:background="@null"
+                         android:textStyle="bold"
+                         android:imeOptions="actionNext"
+                         android:inputType="textCapWords"
+                         android:text=""
+                         android:textColor="@drawable/text_color_enable_disable"
+                         android:textSize="@dimen/font_size14"
+                         />
+
+                 </LinearLayout>
+
+                 <ImageView
+
+                     android:layout_width="36dp"
+                     android:layout_height="36dp"
+                     android:layout_alignParentRight="true"
+                     android:layout_centerVertical="true"
+                     android:paddingRight="@dimen/padding10"
+                     app:srcCompat="@drawable/ic_account_circle_black_36dp" />
+             </RelativeLayout>
+             <View
+                 android:layout_width="match_parent"
+                 android:layout_height=".2dp"
+
+                 android:background="@drawable/border_bottom_line" />
+
+             <RelativeLayout
+                 android:layout_width="match_parent"
+                 android:background="@color/colorWhite"
+                android:layout_marginRight="@dimen/padding10"
+                android:layout_marginLeft="@dimen/padding10"
+                 android:layout_height="wrap_content">
+
+                 <LinearLayout
+                     android:layout_width="match_parent"
+                     android:layout_height="wrap_content"
+                     android:layout_toLeftOf="@+id/icon_name"
+                     android:layout_marginLeft="@dimen/padding10"
+                     android:orientation="vertical">
+
+                     <TextView
+                         android:id="@+id/lbl_lastname"
+                         android:layout_width="match_parent"
+                         android:layout_height="wrap_content"
+                         android:layout_marginLeft="@dimen/padding10"
+                         android:layout_marginTop="@dimen/padding10"
+                         android:layout_marginEnd="@dimen/padding5"
+                         android:layout_marginBottom="@dimen/padding5"
+                         android:layout_toLeftOf="@+id/icon_name"
+                         android:text="Last Name"
+                         android:textColor="@color/secondary_text"
+                         android:textSize="@dimen/font_size12" />
+
+                     <EditText
+                         android:id="@+id/txt1_lastname"
+                         android:layout_width="match_parent"
+                         android:layout_height="wrap_content"
+                         android:layout_below="@+id/lbl_name"
+                         android:layout_marginLeft="@dimen/padding10"
+                         android:layout_marginTop="@dimen/padding5"
+                         android:layout_marginEnd="@dimen/padding5"
+                         android:layout_marginBottom="@dimen/padding10"
+                         android:background="@null"
+                         android:textStyle="bold"
+                         android:imeOptions="actionNext"
+                         android:inputType="textCapWords"
+                         android:text=""
+                         android:textColor="@drawable/text_color_enable_disable"
+                         android:textSize="@dimen/font_size14"
+                         />
+
+                 </LinearLayout>
+
+                 <ImageView
+
+                     android:layout_width="36dp"
+                     android:layout_height="36dp"
+                     android:layout_alignParentRight="true"
+                     android:layout_centerVertical="true"
+                     android:paddingRight="@dimen/padding10"
+                     app:srcCompat="@drawable/ic_account_circle_black_36dp" />
+             </RelativeLayout>
+             <View
+                 android:layout_width="match_parent"
+                 android:layout_height=".7dp"
+             android:layout_marginRight="@dimen/padding10"
+             android:layout_marginLeft="@dimen/padding10"
+
+                 android:background="@drawable/border_bottom_line" />
+-->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+                android:background="@color/colorWhite">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/padding10"
+                    android:layout_toRightOf="@+id/icon_mobilenumber"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/lbl_mobilename"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding5"
+                        android:layout_marginBottom="@dimen/padding2"
+                        android:layout_toLeftOf="@+id/icon_name"
+                        android:text="Mobile Number"
+                        android:textColor="@color/secondary_text"
+                        android:textSize="@dimen/font_size12" />
+
+                    <EditText
+                        android:id="@+id/txt1_mobileNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/lbl_name"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding2"
+                        android:layout_marginBottom="@dimen/padding5"
+                        android:background="@null"
+                        android:imeOptions="actionNext"
+                        android:inputType="number"
+                        android:maxLength="10"
+                        android:maxLines="1"
+                        android:text=""
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textSize="@dimen/font_size14"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/icon_mobilenumber"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_alignParentLeft="true"
+                    android:layout_centerVertical="true"
+                    android:paddingLeft="@dimen/padding5"
+                    android:paddingRight="@dimen/padding5"
+                    app:srcCompat="@drawable/ic_phone_iphone_black_24dp" />
+
+            </RelativeLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height=".7dp"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+
+                android:background="@drawable/border_bottom_line" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+                android:background="@color/colorWhite">
+
+                <ImageView
+                    android:id="@+id/icon_name"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_alignParentLeft="true"
+                    android:layout_centerVertical="true"
+                    android:paddingLeft="@dimen/padding5"
+                    android:paddingRight="@dimen/padding5"
+                    app:srcCompat="@drawable/ic_account_circle_black_36dp" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginLeft="@dimen/padding10"
+                    android:layout_toRightOf="@+id/icon_name"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/lbl_gendername"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding5"
+                        android:layout_marginBottom="@dimen/padding2"
+                        android:layout_toLeftOf="@+id/icon_name"
+                        android:text="Gender"
+                        android:textColor="@color/secondary_text"
+                        android:textSize="@dimen/font_size12" />
+
+                    <EditText
+                        android:id="@+id/txt1_Gender"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/lbl_name"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding2"
+                        android:layout_marginBottom="@dimen/padding5"
+                        android:background="@null"
+                        android:imeOptions="actionNext"
+                        android:inputType="textCapWords"
+                        android:text=""
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textSize="@dimen/font_size14"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+            </RelativeLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height=".7dp"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+
+                android:background="@drawable/border_bottom_line" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+                android:background="@color/colorWhite"
+                android:descendantFocusability="beforeDescendants"
+                android:focusableInTouchMode="true">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/padding10"
+                    android:layout_toRightOf="@+id/icon_blood"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/lbl_name"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding5"
+                        android:layout_marginBottom="@dimen/padding2"
+                        android:layout_toLeftOf="@+id/icon_name"
+                        android:text="Blood Group"
+                        android:textColor="@color/secondary_text"
+                        android:textSize="@dimen/font_size12" />
+
+                    <EditText
+                        android:id="@+id/txt1_bloodgroup"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/lbl_name"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding2"
+                        android:layout_marginBottom="@dimen/padding5"
+                        android:background="@null"
+                        android:imeOptions="actionNext"
+                        android:inputType="textCapWords"
+                        android:text=""
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textSize="@dimen/font_size14"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/icon_blood"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_alignParentLeft="true"
+                    android:layout_centerVertical="true"
+                    android:paddingLeft="@dimen/padding5"
+                    android:paddingRight="@dimen/padding5"
+                    app:srcCompat="@drawable/ic_baseline_blood_colors_24" />
+            </RelativeLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height=".7dp"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+                android:background="@drawable/border_bottom_line" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+                android:background="@color/colorWhite">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/padding10"
+                    android:layout_toRightOf="@+id/icon_dateofbirth"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/lbl_dob"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding5"
+                        android:layout_marginBottom="@dimen/padding2"
+                        android:layout_toLeftOf="@+id/icon_name"
+                        android:text="Date of Birth"
+                        android:textColor="@color/secondary_text"
+                        android:textSize="@dimen/font_size12" />
+
+                    <EditText
+                        android:id="@+id/txt1_dob"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/lbl_name"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding2"
+                        android:layout_marginBottom="@dimen/padding5"
+                        android:background="@null"
+                        android:imeOptions="actionNext"
+                        android:inputType="textCapWords"
+                        android:text=""
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textSize="@dimen/font_size14"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/icon_dateofbirth"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_alignParentLeft="true"
+                    android:layout_centerVertical="true"
+                    android:paddingLeft="@dimen/padding5"
+                    android:paddingRight="@dimen/padding5"
+                    app:srcCompat="@drawable/ic_event_24px" />
+            </RelativeLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height=".7dp"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+
+                android:background="@drawable/border_bottom_line" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+                android:background="@color/colorWhite">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/padding10"
+                    android:layout_toRightOf="@+id/icon_email"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/lbl_email"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding5"
+                        android:layout_marginBottom="@dimen/padding2"
+                        android:layout_toLeftOf="@+id/icon_name"
+                        android:text="Email Id"
+                        android:textColor="@color/secondary_text"
+                        android:textSize="@dimen/font_size12" />
+
+                    <EditText
+                        android:id="@+id/txt1_emailid"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/lbl_name"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding2"
+                        android:layout_marginBottom="@dimen/padding5"
+                        android:background="@null"
+                        android:imeOptions="actionNext"
+                        android:inputType="textEmailAddress"
+                        android:maxLines="1"
+                        android:text=""
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textSize="@dimen/font_size14"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/icon_email"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_alignParentLeft="true"
+                    android:layout_centerVertical="true"
+                    android:paddingLeft="@dimen/padding5"
+                    android:paddingRight="@dimen/padding5"
+                    app:srcCompat="@drawable/ic_email_black_24dp" />
+            </RelativeLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height=".7dp"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+
+                android:background="@drawable/border_bottom_line" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+                android:background="@color/colorWhite">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/padding10"
+                    android:layout_toRightOf="@+id/icon_emr_contact_No"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/lbl1_emergencyContact"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding5"
+                        android:layout_marginBottom="@dimen/padding2"
+                        android:layout_toLeftOf="@+id/icon_name"
+                        android:text="Emergency Contact Number"
+                        android:textColor="@color/secondary_text"
+                        android:textSize="@dimen/font_size12" />
+
+                    <EditText
+                        android:id="@+id/txt1_emergencyContactMobile"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/lbl_name"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding2"
+                        android:layout_marginBottom="@dimen/padding5"
+                        android:background="@null"
+                        android:imeOptions="actionNext"
+                        android:inputType="number"
+                        android:maxLength="10"
+                        android:maxLines="1"
+                        android:text=""
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textSize="@dimen/font_size14"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/icon_emr_contact_No"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_alignParentLeft="true"
+                    android:layout_centerVertical="true"
+                    android:paddingLeft="@dimen/padding5"
+                    android:paddingRight="@dimen/padding5"
+                    app:srcCompat="@drawable/ic_phone_iphone_black_24dp" />
+            </RelativeLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height=".7dp"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+
+                android:background="@drawable/border_bottom_line" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+                android:background="@color/colorWhite">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/padding10"
+                    android:layout_toRightOf="@+id/icon_emr_contact"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/lbl_emergencyContactperson"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding5"
+                        android:layout_marginBottom="@dimen/padding2"
+                        android:layout_toLeftOf="@+id/icon_name"
+                        android:text="Emergency Contact Person"
+                        android:textColor="@color/secondary_text"
+                        android:textSize="@dimen/font_size12" />
+
+                    <EditText
+                        android:id="@+id/txt1_emergencyContactperson"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/lbl_name"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding2"
+                        android:layout_marginBottom="@dimen/padding5"
+                        android:background="@null"
+                        android:imeOptions="actionNext"
+                        android:inputType="textCapWords"
+                        android:text=""
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textSize="@dimen/font_size14"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/icon_emr_contact"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_alignParentLeft="true"
+                    android:layout_centerVertical="true"
+                    android:paddingLeft="@dimen/padding5"
+                    android:paddingRight="@dimen/padding5"
+                    app:srcCompat="@drawable/ic_account_circle_black_36dp" />
+            </RelativeLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height=".7dp"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+
+                android:background="@drawable/border_bottom_line" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+                android:background="@color/colorWhite"
+                android:descendantFocusability="beforeDescendants"
+                android:focusableInTouchMode="true">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/padding10"
+                    android:layout_toRightOf="@+id/icon_state"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/lbl_state"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding5"
+                        android:layout_marginBottom="@dimen/padding2"
+                        android:layout_toLeftOf="@+id/icon_name"
+                        android:text="State"
+                        android:textColor="@color/secondary_text"
+                        android:textSize="@dimen/font_size12" />
+
+                    <EditText
+                        android:id="@+id/txt1_addressState"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/lbl_name"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding2"
+                        android:layout_marginBottom="@dimen/padding5"
+                        android:background="@null"
+                        android:drawableRight="@drawable/arrow"
+                        android:imeOptions="actionNext"
+                        android:inputType="textCapWords"
+                        android:paddingRight="@dimen/padding5"
+                        android:text=""
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textSize="@dimen/font_size14"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/icon_state"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_alignParentLeft="true"
+                    android:layout_centerVertical="true"
+                    android:paddingLeft="@dimen/padding5"
+                    android:paddingRight="@dimen/padding5"
+                    app:srcCompat="@drawable/ic_location_on_black_24dp" />
+            </RelativeLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height=".7dp"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+
+                android:background="@drawable/border_bottom_line" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+                android:background="@color/colorWhite"
+                android:descendantFocusability="beforeDescendants"
+                android:focusableInTouchMode="true">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/padding10"
+                    android:layout_toRightOf="@+id/icon_district"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/lbl_District"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding5"
+                        android:layout_marginBottom="@dimen/padding2"
+                        android:layout_toLeftOf="@+id/icon_name"
+                        android:text="District"
+                        android:textColor="@color/secondary_text"
+                        android:textSize="@dimen/font_size12" />
+
+                    <EditText
+                        android:id="@+id/txt1_addressDistrict"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/lbl_name"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding2"
+                        android:layout_marginBottom="@dimen/padding5"
+                        android:background="@null"
+                        android:drawableRight="@drawable/arrow"
+                        android:imeOptions="actionNext"
+                        android:inputType="textCapWords"
+                        android:paddingRight="@dimen/padding5"
+                        android:text=""
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textSize="@dimen/font_size14"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/icon_district"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_alignParentLeft="true"
+                    android:layout_centerVertical="true"
+                    android:paddingLeft="@dimen/padding5"
+                    android:paddingRight="@dimen/padding5"
+                    app:srcCompat="@drawable/ic_location_on_black_24dp" />
+            </RelativeLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height=".7dp"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+
+                android:background="@drawable/border_bottom_line" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+                android:background="@color/colorWhite">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/padding10"
+                    android:layout_toRightOf="@+id/icon_address"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/lbl_address"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding5"
+                        android:layout_marginBottom="@dimen/padding2"
+                        android:layout_toLeftOf="@+id/icon_name"
+                        android:text="Address"
+                        android:textColor="@color/secondary_text"
+                        android:textSize="@dimen/font_size12" />
+
+                    <EditText
+                        android:id="@+id/txt1_address"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/lbl_name"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding2"
+                        android:layout_marginBottom="@dimen/padding5"
+                        android:background="@null"
+                        android:imeOptions="actionNext"
+                        android:inputType="textCapWords"
+                        android:text=""
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textSize="@dimen/font_size14"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/icon_address"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_alignParentLeft="true"
+                    android:layout_centerVertical="true"
+                    android:paddingLeft="@dimen/padding5"
+                    android:paddingRight="@dimen/padding5"
+                    app:srcCompat="@drawable/ic_location_on_black_24dp" />
+            </RelativeLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height=".7dp"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+
+                android:background="@drawable/border_bottom_line" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+                android:background="@color/colorWhite">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/padding10"
+                    android:layout_toRightOf="@+id/icon_country"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/lbl_country"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding5"
+                        android:layout_marginBottom="@dimen/padding2"
+                        android:layout_toLeftOf="@+id/icon_name"
+                        android:text="Country"
+                        android:textColor="@color/secondary_text"
+                        android:textSize="@dimen/font_size12" />
+
+                    <EditText
+                        android:id="@+id/txt1_country"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/lbl_name"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding2"
+                        android:layout_marginBottom="@dimen/padding5"
+                        android:background="@null"
+                        android:imeOptions="actionNext"
+                        android:inputType="textCapWords"
+                        android:text=""
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textSize="@dimen/font_size14"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/icon_country"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_alignParentLeft="true"
+                    android:layout_centerVertical="true"
+                    android:paddingLeft="@dimen/padding5"
+                    android:paddingRight="@dimen/padding5"
+                    app:srcCompat="@drawable/ic_location_on_black_24dp" />
+            </RelativeLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height=".7dp"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+
+                android:background="@drawable/border_bottom_line" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+                android:background="@color/colorWhite">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/padding10"
+                    android:layout_toRightOf="@+id/icon_username"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/lbl_username"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding5"
+                        android:layout_marginBottom="@dimen/padding2"
+                        android:layout_toLeftOf="@+id/icon_name"
+                        android:text="UserName"
+                        android:textColor="@color/secondary_text"
+                        android:textSize="@dimen/font_size12" />
+
+                    <EditText
+                        android:id="@+id/txt1_username"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/lbl_name"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding2"
+                        android:layout_marginBottom="@dimen/padding5"
+                        android:background="@null"
+                        android:imeOptions="actionNext"
+                        android:inputType="textCapWords"
+                        android:text=""
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textSize="@dimen/font_size14"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/icon_username"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_alignParentLeft="true"
+                    android:layout_centerVertical="true"
+                    android:paddingLeft="@dimen/padding5"
+                    android:paddingRight="@dimen/padding5"
+                    app:srcCompat="@drawable/ic_account_circle_black_36dp" />
+            </RelativeLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height=".7dp"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+
+                android:background="@drawable/border_bottom_line" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+                android:background="@color/colorWhite"
+                android:descendantFocusability="beforeDescendants"
+                android:focusableInTouchMode="true">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/padding10"
+                    android:layout_toRightOf="@+id/icon_dept"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/lbl_department"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding5"
+                        android:layout_marginBottom="@dimen/padding2"
+                        android:layout_toLeftOf="@+id/icon_name"
+                        android:text="Department"
+                        android:textColor="@color/secondary_text"
+                        android:textSize="@dimen/font_size12" />
+
+                    <EditText
+                        android:id="@+id/txt1_department"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/lbl_name"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding2"
+                        android:layout_marginBottom="@dimen/padding5"
+                        android:background="@null"
+                        android:drawableRight="@drawable/arrow"
+                        android:imeOptions="actionNext"
+                        android:inputType="textCapWords"
+                        android:paddingRight="@dimen/padding5"
+                        android:text=""
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textSize="@dimen/font_size14"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/icon_dept"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_alignParentLeft="true"
+                    android:layout_centerVertical="true"
+                    android:paddingLeft="@dimen/padding5"
+                    android:paddingRight="@dimen/padding5"
+                    app:srcCompat="@drawable/ic_group_black_24dp" />
+            </RelativeLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height=".7dp"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+
+                android:background="@drawable/border_bottom_line" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+                android:background="@color/colorWhite"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/padding10"
+                    android:layout_toRightOf="@+id/icon_designation"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/lbl_designation"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding5"
+                        android:layout_marginBottom="@dimen/padding2"
+                        android:layout_toLeftOf="@+id/icon_name"
+                        android:text="Designation"
+                        android:textColor="@color/secondary_text"
+                        android:textSize="@dimen/font_size12" />
+
+                    <EditText
+                        android:id="@+id/txt1_designation"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/lbl_name"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding2"
+                        android:layout_marginBottom="@dimen/padding5"
+                        android:background="@null"
+                        android:imeOptions="actionNext"
+                        android:inputType="textCapWords"
+                        android:text=""
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textSize="@dimen/font_size14"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/icon_designation"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_alignParentLeft="true"
+                    android:layout_centerVertical="true"
+                    android:paddingLeft="@dimen/padding5"
+                    android:paddingRight="@dimen/padding5"
+                    app:srcCompat="@drawable/ic_account_circle_black_36dp" />
+            </RelativeLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height=".7dp"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+
+                android:background="@drawable/border_bottom_line"
+                android:visibility="gone" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+                android:background="@color/colorWhite">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/padding10"
+                    android:layout_toRightOf="@+id/icon_doj"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/lbl_doj"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding5"
+                        android:layout_marginBottom="@dimen/padding2"
+                        android:layout_toLeftOf="@+id/icon_name"
+                        android:text="Date of Joining"
+                        android:textColor="@color/secondary_text"
+                        android:textSize="@dimen/font_size12" />
+
+                    <EditText
+                        android:id="@+id/txt1_doj"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/lbl_name"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding2"
+                        android:layout_marginBottom="@dimen/padding5"
+                        android:background="@null"
+                        android:imeOptions="actionNext"
+                        android:inputType="textCapWords"
+                        android:text=""
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textSize="@dimen/font_size14"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/icon_doj"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_alignParentLeft="true"
+                    android:layout_centerVertical="true"
+                    android:paddingLeft="@dimen/padding5"
+                    android:paddingRight="@dimen/padding5"
+                    app:srcCompat="@drawable/ic_event_24px" />
+            </RelativeLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height=".7dp"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+
+                android:background="@drawable/border_bottom_line" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+                android:background="@color/colorWhite">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/padding10"
+                    android:layout_toRightOf="@+id/icon_emp_code"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/lbl_empcode"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding5"
+                        android:layout_marginBottom="@dimen/padding2"
+                        android:layout_toLeftOf="@+id/icon_name"
+                        android:text="Employee Code"
+                        android:textColor="@color/secondary_text"
+                        android:textSize="@dimen/font_size12" />
+
+                    <EditText
+                        android:id="@+id/txt1_employeeCode"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/lbl_name"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding2"
+                        android:layout_marginBottom="@dimen/padding5"
+                        android:background="@null"
+                        android:imeOptions="actionNext"
+                        android:inputType="textCapWords"
+                        android:maxLength="9"
+                        android:text=""
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textSize="@dimen/font_size14"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/icon_emp_code"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_alignParentLeft="true"
+                    android:layout_centerVertical="true"
+                    android:paddingLeft="@dimen/padding5"
+                    android:paddingRight="@dimen/padding5"
+                    app:srcCompat="@drawable/ic_account_circle_black_36dp" />
+            </RelativeLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height=".7dp"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+
+                android:background="@drawable/border_bottom_line" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+                android:background="@color/colorWhite"
+                android:descendantFocusability="beforeDescendants"
+                android:focusableInTouchMode="true"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/padding10"
+                    android:layout_toRightOf="@+id/icon_manager"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/lbl_manager"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding5"
+                        android:layout_marginBottom="@dimen/padding2"
+                        android:layout_toLeftOf="@+id/icon_name"
+                        android:text="Manager"
+                        android:textColor="@color/secondary_text"
+                        android:textSize="@dimen/font_size12" />
+
+                    <EditText
+                        android:id="@+id/txt1_manager"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/lbl_name"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding2"
+                        android:layout_marginBottom="@dimen/padding5"
+                        android:background="@null"
+                        android:drawableRight="@drawable/arrow"
+                        android:imeOptions="actionNext"
+                        android:inputType="textCapWords"
+                        android:text=""
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textSize="@dimen/font_size14"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/icon_manager"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_alignParentLeft="true"
+                    android:layout_centerVertical="true"
+                    android:paddingLeft="@dimen/padding5"
+                    android:paddingRight="@dimen/padding5"
+                    app:srcCompat="@drawable/ic_account_profile_36dp" />
+            </RelativeLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height=".7dp"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+
+                android:background="@drawable/border_bottom_line"
+                android:visibility="gone" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+                android:background="@color/colorWhite"
+                android:descendantFocusability="beforeDescendants"
+                android:focusableInTouchMode="true">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/padding10"
+                    android:layout_toRightOf="@+id/icon_org"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/lbl_organization"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding5"
+                        android:layout_marginBottom="@dimen/padding2"
+                        android:layout_toLeftOf="@+id/icon_name"
+                        android:text="Organization"
+                        android:textColor="@color/secondary_text"
+                        android:textSize="@dimen/font_size12" />
+
+                    <EditText
+                        android:id="@+id/txt1_organizations"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/lbl_name"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding2"
+                        android:layout_marginBottom="@dimen/padding5"
+                        android:background="@null"
+                        android:imeOptions="actionNext"
+                        android:inputType="textCapWords"
+                        android:text=""
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textSize="@dimen/font_size14"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/icon_org"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_alignParentLeft="true"
+                    android:layout_centerVertical="true"
+                    android:paddingLeft="@dimen/padding5"
+                    android:paddingRight="@dimen/padding5"
+                    app:srcCompat="@drawable/ic_outline_org_tree_24" />
+            </RelativeLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height=".7dp"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+
+                android:background="@drawable/border_bottom_line" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/padding10"
+                android:layout_marginRight="@dimen/padding10"
+                android:background="@color/colorWhite">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/padding10"
+                    android:layout_toRightOf="@+id/icon_role"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/lbl_role"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding5"
+                        android:layout_marginBottom="@dimen/padding2"
+                        android:layout_toLeftOf="@+id/icon_name"
+                        android:text="Role"
+                        android:textColor="@color/secondary_text"
+                        android:textSize="@dimen/font_size12" />
+
+                    <EditText
+                        android:id="@+id/txt1_roles"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/lbl_name"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding2"
+                        android:layout_marginBottom="@dimen/padding5"
+                        android:background="@null"
+                        android:imeOptions="actionNext"
+                        android:inputType="textCapWords"
+                        android:text=""
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textSize="@dimen/font_size14"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/icon_role"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_alignParentLeft="true"
+                    android:layout_centerVertical="true"
+                    android:paddingLeft="@dimen/padding5"
+                    android:paddingRight="@dimen/padding5"
+                    app:srcCompat="@drawable/ic_account_circle_black_36dp" />
+            </RelativeLayout>
+            <!--<RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:descendantFocusability="beforeDescendants"
+                android:focusableInTouchMode="true"
+                android:background="@color/colorWhite"
+                android:layout_marginRight="@dimen/padding10"
+                android:layout_marginLeft="@dimen/padding10">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                     android:layout_toRightOf="@+id/icon_dateofbirth"
+                    android:layout_marginLeft="@dimen/padding10"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/lbl_officelocation"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding5"
+                        android:layout_marginBottom="@dimen/padding2"
+                        android:layout_toLeftOf="@+id/icon_name"
+                        android:text="Office Location"
+                        android:textColor="@color/secondary_text"
+                        android:textSize="@dimen/font_size12" />
+
+                    <EditText
+                        android:id="@+id/txt1_officelocation"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/lbl_name"
+                        android:drawableRight="@drawable/arrow"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginTop="@dimen/padding2"
+                        android:layout_marginEnd="@dimen/padding2"
+                        android:layout_marginBottom="@dimen/padding5"
+                        android:background="@null"
+                        android:textStyle="bold"
+                        android:imeOptions="actionNext"
+                        android:inputType="textCapWords"
+                        android:text=""
+                        android:textColor="@drawable/text_color_enable_disable"
+                        android:textSize="@dimen/font_size14"
+                        />
+
+                </LinearLayout>
+
+               &lt;!&ndash; <ImageView
+
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:paddingRight="@dimen/padding10"
+                    app:srcCompat="@drawable/ic_location_on_black_24dp" />&ndash;&gt;
+            </RelativeLayout>
+            <View
+                android:layout_width="match_parent"
+                android:layout_height=".5dp"
+
+                android:background="@drawable/border_bottom_line" />
+-->
+            <!--<LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/colorWhite"
+                android:layout_marginRight="@dimen/padding10"
+                android:layout_marginLeft="@dimen/padding10"
+                android:orientation="vertical">
+
+
+                <TextView
+                    android:id="@+id/lbl1_medicalHistory"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="@dimen/padding5"
+                    android:text="Confirmed"
+                    android:textColor="@color/menu_gray"
+                    android:textSize="@dimen/font_size12" />
+
+                <TextView
+                    android:id="@+id/txt1_confirmed"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="@dimen/padding5"
+                    android:text=""
+                    android:textColor="@drawable/text_color_enable_disable"
+                    android:textStyle="bold"
+                    android:textSize="@dimen/font_size14" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height=".7dp"
+            android:layout_marginRight="@dimen/padding10"
+            android:layout_marginLeft="@dimen/padding10"
+
+                    android:background="@drawable/border_bottom_line" />
+
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height=".7dp"
+            android:layout_marginRight="@dimen/padding10"
+            android:layout_marginLeft="@dimen/padding10"
+
+                    android:background="@drawable/border_bottom_line" />
+            </LinearLayout>-->
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:id="@+id/bottom_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:orientation="vertical"
+        android:padding="@dimen/padding5">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnSubmitPatientInfo"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/height_text"
+                android:background="@drawable/button_color_code"
+                android:padding="10dp"
+                android:text="Update Profile"
+                android:textColor="@color/colorWhite"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/hidePopup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_gravity="bottom"
+        android:visibility="gone">
+
+        <include layout="@layout/salutation" />
+    </LinearLayout>
+</RelativeLayout>

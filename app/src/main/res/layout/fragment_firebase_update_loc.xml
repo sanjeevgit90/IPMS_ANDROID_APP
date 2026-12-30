@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorWhite"
+    android:clickable="true"
+    >
+
+
+    <LinearLayout
+        android:id="@+id/layout_sizeCount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <include layout="@layout/lay_sort" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/color_pink"
+            android:padding="5dp">
+
+            <TextView
+                android:id="@+id/txtsearchresult_size"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentLeft="true"
+                android:text="size"
+                android:textColor="@color/colorWhite" />
+
+        </RelativeLayout>
+
+        <LinearLayout
+            android:id="@+id/layout_list"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="visible">
+
+            <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+                android:id="@+id/swipeRefreshLayout"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/recycleviewsearch"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                </androidx.recyclerview.widget.RecyclerView>
+            </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <ProgressBar
+        android:id="@+id/progress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:id="@+id/layout_filters"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:background="@color/colorWhite"
+        android:descendantFocusability="beforeDescendants"
+        android:focusableInTouchMode="true"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="right"
+            android:background="@drawable/btn_shape"
+            android:orientation="horizontal"
+            android:padding="5dp">
+
+            <TextView
+                android:id="@+id/txt_clear"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_marginTop="5dp"
+                android:gravity="left"
+                android:paddingRight="15dp"
+                android:text="CLEAR"
+                android:textColor="@color/colorWhite"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/btnCancel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentLeft="true"
+                android:layout_marginTop="5dp"
+                android:gravity="left"
+                android:paddingRight="15dp"
+                android:text="LIST"
+                android:textColor="@color/colorWhite"
+                android:textStyle="bold" />
+        </RelativeLayout>
+
+     <!--   <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">-->
+
+         <LinearLayout
+             android:layout_width="match_parent"
+             android:layout_height="wrap_content">
+             <fragment xmlns:android="http://schemas.android.com/apk/res/android"
+                 xmlns:map="http://schemas.android.com/apk/res-auto"
+                 xmlns:tools="http://schemas.android.com/tools"
+                 android:id="@+id/map"
+                 android:name="com.google.android.gms.maps.SupportMapFragment"
+                 android:layout_width="match_parent"
+                 android:layout_height="match_parent"
+                 tools:context=".ui.googlepages.MapsActivity" />
+         </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clipToPadding="true"
+                android:orientation="vertical"
+                android:paddingBottom="45dp"
+                android:paddingLeft="20dp"
+                android:visibility="gone"
+                android:paddingRight="20dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/font_size10"
+                    android:weightSum="4">
+
+                    <EditText
+                        android:id="@+id/edt_travellerBodyTemp"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/height_text"
+                        android:background="@drawable/sh_r_white"
+                        android:inputType="number"
+                        android:maxLines="1"
+                        android:gravity="left|center_vertical"
+                        android:layout_gravity="center_vertical"
+                        android:padding="@dimen/padding7"
+                        android:singleLine="true"
+                        android:hint="@string/travellerBodyTemp"
+                        android:textSize="@dimen/font_size15"
+                        android:textColor="@color/black"
+                        android:textCursorDrawable="@drawable/color_cursor"
+                        android:text=""/>
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/font_size10"
+                    android:weightSum="4">
+
+
+                    <TextView
+                        android:id="@+id/txt_travellerCountryOfOrgin"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/height_text"
+                        android:background="@drawable/spinner_bg"
+                        android:clickable="true"
+                        android:drawableRight="@drawable/arrow"
+                        android:hint="@string/travellerCountryOfOrgin"
+                        android:padding="@dimen/padding7"
+                        android:text="@string/travellerCountryOfOrgin"
+                        android:textColor="@color/black" />
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/font_size10"
+                    android:weightSum="4">
+                    <TextView
+                        android:id="@+id/txt_travellingDestination"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/height_text"
+                        android:background="@drawable/spinner_bg"
+                        android:clickable="true"
+                        android:drawableRight="@drawable/arrow"
+                        android:hint="@string/rravellingDestination"
+                        android:padding="@dimen/padding7"
+                        android:text="@string/rravellingDestination"
+                        android:textColor="@color/black" />
+                </LinearLayout>
+
+               <!-- <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/font_size10"
+                    android:weightSum="4">
+                    <TextView
+                        android:id="@+id/txt_travellerBodyTemp"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/height_text"
+                        android:background="@drawable/spinner_bg"
+                        android:clickable="true"
+                        android:drawableRight="@drawable/arrow"
+                        android:hint="@string/travellerBodyTemp"
+                        android:padding="@dimen/padding7"
+                        android:text="@string/travellerBodyTemp"
+                        android:textColor="@color/black" />
+                </LinearLayout>-->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/font_size10"
+                    android:weightSum="4">
+
+                    <TextView
+                        android:id="@+id/txt_travellerArrivalDate"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/height_text"
+                        android:background="@drawable/spinner_bg"
+                        android:clickable="true"
+                        android:drawableRight="@drawable/date_icon"
+                        android:padding="@dimen/padding7"
+                        android:text="@string/travellerArrivalDate"
+                        android:textColor="@color/black" />
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/padding10"
+                    android:layout_weight="4"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/btnApply"
+                        android:layout_width="@dimen/width_btn"
+                        android:layout_height="@dimen/height_text"
+                        android:background="@drawable/btn_bg_blue"
+                        android:padding="10dp"
+                        android:text="Apply"
+                        android:textColor="@color/colorWhite"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+            </LinearLayout>
+        <!--</ScrollView>-->
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/layout_nodata_found"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:gravity="center_horizontal"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/error_nodata_found" />
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:id="@+id/hidePopup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_gravity="bottom"
+        android:visibility="gone">
+
+        <include layout="@layout/salutation" />
+    </LinearLayout>
+</RelativeLayout>

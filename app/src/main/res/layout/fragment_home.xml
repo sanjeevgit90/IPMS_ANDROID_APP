@@ -1,0 +1,869 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/swipeRefreshLayout"
+        android:layout_width="match_parent"
+        android:visibility="visible"
+        android:layout_height="match_parent">
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:weightSum="10">
+
+        <LinearLayout
+            android:id="@+id/po_task_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:weightSum="10">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/POrecycleviewsearch"
+                android:visibility="visible"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+            </androidx.recyclerview.widget.RecyclerView>
+           <!-- <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/RCrecycleviewsearch"
+                android:visibility="visible"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+            </androidx.recyclerview.widget.RecyclerView>-->
+
+        <!-- po task-->
+
+            <androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+                xmlns:card_view="http://schemas.android.com/apk/res-auto"
+                xmlns:app="http://schemas.android.com/apk/res-auto"
+                xmlns:tools="http://schemas.android.com/tools"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                android:layout_marginTop="2dp"
+                android:layout_marginBottom="2dp"
+                android:elevation="3dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="1dp"
+                android:weightSum="10"
+                android:orientation="vertical"
+                android:padding="1dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/padding5"
+                    android:gravity="center_horizontal"
+                    android:weightSum="100">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/colorPrimaryDark"
+                        android:textSize="@dimen/font_size13"
+                        android:textStyle="bold"
+                        android:text="Total No. of PO"/>
+
+                </LinearLayout>
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginLeft="@dimen/padding10"
+                    android:layout_marginRight="@dimen/padding10"
+                    android:background="@color/Purchase_Order_border_color"/>
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="100dp"
+                    android:layout_margin="1dp"
+                    android:weightSum="10"
+                    android:orientation="horizontal"
+                    android:padding="1dp">
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:layout_weight="5"
+                    android:paddingLeft="@dimen/padding7"
+                    android:paddingTop="@dimen/padding7"
+                    android:layout_alignParentLeft="true">
+                     <ImageView
+                        android:src="@drawable/approved_img"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                         android:layout_gravity="center"
+                         android:layout_marginRight="@dimen/padding10"
+                        android:scaleType="centerCrop" />
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:orientation="vertical">
+
+                    <TextView
+
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentBottom="true"
+                        android:layout_centerInParent="true"
+                        android:gravity="center_horizontal"
+                        android:text="Approved"
+                        android:layout_marginBottom="@dimen/padding5"
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/font_size15" />
+                    <TextView
+                        android:id="@+id/txttotalpo_approved"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:layout_marginTop="@dimen/padding5"
+                        android:text=""
+                        android:textColor="@color/black"
+                        android:textSize="@dimen/padding20" />
+
+
+                </LinearLayout>
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    android:layout_weight="5"
+                    android:gravity="center_horizontal|center_vertical">
+
+                    <ImageView
+                        android:src="@drawable/pending_img"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginRight="@dimen/padding10"
+                        android:scaleType="centerCrop" />
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:orientation="vertical">
+
+                        <TextView
+
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentBottom="true"
+                            android:layout_centerInParent="true"
+                            android:gravity="center_horizontal"
+                            android:text="Pending"
+                            android:layout_marginBottom="@dimen/padding5"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/font_size15" />
+                        <TextView
+                            android:id="@+id/txttotalpo_pending"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:layout_marginTop="@dimen/padding5"
+                            android:text=""
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/padding20" />
+                    </LinearLayout>
+                </LinearLayout>
+                </LinearLayout>
+
+            </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+                xmlns:card_view="http://schemas.android.com/apk/res-auto"
+                xmlns:app="http://schemas.android.com/apk/res-auto"
+                xmlns:tools="http://schemas.android.com/tools"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                android:visibility="visible"
+                android:layout_marginTop="2dp"
+                android:layout_marginBottom="2dp"
+                android:elevation="3dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="1dp"
+                    android:weightSum="10"
+                    android:orientation="vertical"
+                    android:padding="1dp">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="@dimen/padding5"
+                        android:gravity="center_horizontal"
+                        android:weightSum="100">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/colorPrimaryDark"
+                            android:textSize="@dimen/font_size13"
+                            android:textStyle="bold"
+                            android:text="Total No. of RC"/>
+
+                    </LinearLayout>
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginRight="@dimen/padding10"
+                        android:background="@color/Purchase_Order_border_color"/>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="100dp"
+                        android:layout_margin="1dp"
+                        android:weightSum="10"
+                        android:orientation="horizontal"
+                        android:padding="1dp">
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:orientation="horizontal"
+                            android:layout_weight="5"
+                            android:paddingLeft="@dimen/padding7"
+                            android:paddingTop="@dimen/padding7"
+                            android:layout_alignParentLeft="true">
+                            <ImageView
+                                android:src="@drawable/approved_img"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:layout_marginRight="@dimen/padding10"
+                                android:scaleType="centerCrop" />
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:orientation="vertical">
+
+                                <TextView
+
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_alignParentBottom="true"
+                                    android:layout_centerInParent="true"
+                                    android:gravity="center_horizontal"
+                                    android:text="Approved"
+                                    android:layout_marginBottom="@dimen/padding5"
+                                    android:textColor="@color/black"
+                                    android:textSize="@dimen/font_size15" />
+                                <TextView
+                                    android:id="@+id/txttotalrc_approved"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center"
+                                    android:layout_marginTop="@dimen/padding5"
+                                    android:text=""
+                                    android:textColor="@color/black"
+                                    android:textSize="@dimen/padding20" />
+
+
+                            </LinearLayout>
+                        </LinearLayout>
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:orientation="horizontal"
+                            android:layout_weight="5"
+                            android:gravity="center_horizontal|center_vertical">
+
+                            <ImageView
+                                android:src="@drawable/pending_img"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:layout_marginRight="@dimen/padding10"
+                                android:scaleType="centerCrop" />
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:orientation="vertical">
+
+                                <TextView
+
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_alignParentBottom="true"
+                                    android:layout_centerInParent="true"
+                                    android:gravity="center_horizontal"
+                                    android:text="Pending"
+                                    android:layout_marginBottom="@dimen/padding5"
+                                    android:textColor="@color/black"
+                                    android:textSize="@dimen/font_size15" />
+                                <TextView
+                                    android:id="@+id/txttotalrc_pending"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center"
+                                    android:layout_marginTop="@dimen/padding5"
+                                    android:text=""
+                                    android:textColor="@color/black"
+                                    android:textSize="@dimen/padding20" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+                xmlns:card_view="http://schemas.android.com/apk/res-auto"
+                xmlns:app="http://schemas.android.com/apk/res-auto"
+                xmlns:tools="http://schemas.android.com/tools"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                android:visibility="visible"
+                android:layout_marginTop="2dp"
+                android:layout_marginBottom="2dp"
+                android:elevation="3dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="1dp"
+                    android:weightSum="10"
+                    android:orientation="vertical"
+                    android:padding="1dp">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="@dimen/padding5"
+                        android:gravity="center_horizontal"
+                        android:weightSum="100">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/colorPrimaryDark"
+                            android:textSize="@dimen/font_size13"
+                            android:textStyle="bold"
+                            android:text="Total No. of Vendor Invoice"/>
+
+                    </LinearLayout>
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginRight="@dimen/padding10"
+                        android:background="@color/Purchase_Order_border_color"/>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="100dp"
+                        android:layout_margin="1dp"
+                        android:weightSum="10"
+                        android:orientation="horizontal"
+                        android:padding="1dp">
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:orientation="horizontal"
+                            android:layout_weight="5"
+                            android:paddingLeft="@dimen/padding7"
+                            android:paddingTop="@dimen/padding7"
+                            android:layout_alignParentLeft="true">
+                            <ImageView
+                                android:src="@drawable/approved_img"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:layout_marginRight="@dimen/padding10"
+                                android:scaleType="centerCrop" />
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:orientation="vertical">
+
+                                <TextView
+
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_alignParentBottom="true"
+                                    android:layout_centerInParent="true"
+                                    android:gravity="center_horizontal"
+                                    android:text="Approved"
+                                    android:layout_marginBottom="@dimen/padding5"
+                                    android:textColor="@color/black"
+                                    android:textSize="@dimen/font_size15" />
+                                <TextView
+                                    android:id="@+id/txttotal_vendor_invoice_approved"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center"
+                                    android:layout_marginTop="@dimen/padding5"
+                                    android:text=""
+                                    android:textColor="@color/black"
+                                    android:textSize="@dimen/padding20" />
+
+
+                            </LinearLayout>
+                        </LinearLayout>
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:orientation="horizontal"
+                            android:layout_weight="5"
+                            android:gravity="center_horizontal|center_vertical">
+
+                            <ImageView
+                                android:src="@drawable/pending_img"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:layout_marginRight="@dimen/padding10"
+                                android:scaleType="centerCrop" />
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:orientation="vertical">
+
+                                <TextView
+
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_alignParentBottom="true"
+                                    android:layout_centerInParent="true"
+                                    android:gravity="center_horizontal"
+                                    android:text="Pending"
+                                    android:layout_marginBottom="@dimen/padding5"
+                                    android:textColor="@color/black"
+                                    android:textSize="@dimen/font_size15" />
+                                <TextView
+                                    android:id="@+id/txttotal_vendor_invoice_pending"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center"
+                                    android:layout_marginTop="@dimen/padding5"
+                                    android:text=""
+                                    android:textColor="@color/black"
+                                    android:textSize="@dimen/padding20" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+                xmlns:card_view="http://schemas.android.com/apk/res-auto"
+                xmlns:app="http://schemas.android.com/apk/res-auto"
+                xmlns:tools="http://schemas.android.com/tools"
+                android:id="@+id/card_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                android:layout_marginTop="2dp"
+                android:layout_marginBottom="2dp"
+                android:elevation="3dp">
+                <LinearLayout
+                    android:id="@+id/layout_parent"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="1dp"
+                    android:weightSum="10"
+                    android:orientation="vertical"
+                    android:padding="1dp">
+                    <LinearLayout
+                        android:id="@+id/po_layout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:padding="@dimen/padding5"
+                        android:weightSum="100">
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="50"
+                            android:textColor="@color/colorPrimaryDark"
+                            android:textSize="@dimen/font_size13"
+                            android:gravity="center"
+                            android:textStyle="bold"
+                            android:text="Total No.Assets Uploaded"/>
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="50"
+                            android:textColor="@color/colorPrimaryDark"
+                            android:textSize="@dimen/font_size13"
+                            android:gravity="center"
+                            android:textStyle="bold"
+                            android:text="Total No. Tickets Raised"/>
+
+                    </LinearLayout>
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginRight="@dimen/padding10"
+                        android:background="@color/Purchase_Order_border_color"/>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="100dp"
+                        android:layout_margin="1dp"
+                        android:weightSum="10"
+                        android:orientation="horizontal"
+                        android:padding="1dp">
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:orientation="horizontal"
+                            android:layout_weight="5"
+                            android:paddingTop="@dimen/padding7"
+                            android:gravity="center">
+                           <!-- <ImageView
+                                android:src="@drawable/approved_img"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:layout_marginRight="@dimen/padding10"
+                                android:scaleType="centerCrop" />-->
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:orientation="vertical">
+
+                              <!--  <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_alignParentBottom="true"
+                                    android:layout_centerInParent="true"
+                                    android:gravity="center_horizontal"
+                                    android:text="Approved"
+                                    android:layout_marginBottom="@dimen/padding5"
+                                    android:textColor="@color/black"
+                                    android:textSize="@dimen/font_size15" />-->
+                                <TextView
+                                    android:id="@+id/txttotal_asset_uploaded_approved"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center"
+                                    android:text=""
+                                    android:textColor="@color/black"
+                                    android:textSize="@dimen/padding20" />
+
+
+                            </LinearLayout>
+                        </LinearLayout>
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:orientation="horizontal"
+                            android:layout_weight="5"
+                            android:gravity="center_horizontal|center_vertical">
+
+                            <!--<ImageView
+                                android:src="@drawable/pending_img"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:layout_marginRight="@dimen/padding10"
+                                android:scaleType="centerCrop" />-->
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:orientation="vertical">
+
+                               <!-- <TextView
+
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_alignParentBottom="true"
+                                    android:layout_centerInParent="true"
+                                    android:gravity="center_horizontal"
+                                    android:text="Pending"
+                                    android:layout_marginBottom="@dimen/padding5"
+                                    android:textColor="@color/black"
+                                    android:textSize="@dimen/font_size15" />-->
+                                <TextView
+                                    android:id="@+id/txttotal_ticket_raises_approved"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center"
+                                    android:text=""
+                                    android:textColor="@color/black"
+                                    android:textSize="@dimen/padding20" />
+                                 </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!--<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+                xmlns:card_view="http://schemas.android.com/apk/res-auto"
+                xmlns:app="http://schemas.android.com/apk/res-auto"
+                xmlns:tools="http://schemas.android.com/tools"
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                android:layout_marginTop="2dp"
+                android:layout_marginBottom="2dp"
+                android:elevation="3dp">
+                <LinearLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="1dp"
+                    android:weightSum="10"
+                    android:orientation="vertical"
+                    android:padding="1dp">
+                    <LinearLayout
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="@dimen/padding5"
+                        android:gravity="center_horizontal"
+                        android:weightSum="100">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/colorPrimaryDark"
+                            android:textSize="@dimen/font_size11"
+                            android:text="Total No. Tickets Raised"/>
+
+                    </LinearLayout>
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginLeft="@dimen/padding10"
+                        android:layout_marginRight="@dimen/padding10"
+                        android:background="@color/Purchase_Order_border_color"/>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="100dp"
+                        android:layout_margin="1dp"
+                        android:weightSum="10"
+                        android:orientation="horizontal"
+
+                        android:padding="1dp">
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:orientation="horizontal"
+                            android:layout_weight="10"
+                            android:gravity="center"
+                            android:paddingTop="@dimen/padding7">
+                            <ImageView
+                                android:src="@drawable/approved_img"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:layout_marginRight="@dimen/padding10"
+                                android:scaleType="centerCrop" />
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:orientation="vertical">
+
+                                <TextView
+
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_alignParentBottom="true"
+                                    android:layout_centerInParent="true"
+                                    android:gravity="center_horizontal"
+                                    android:text="Approved"
+                                    android:layout_marginBottom="@dimen/padding5"
+                                    android:textColor="@color/black"
+                                    android:textSize="@dimen/font_size15" />
+                                <TextView
+                                    android:id="@+id/txttotal_ticket_raises_approved"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center"
+                                    android:layout_marginTop="@dimen/padding5"
+                                    android:text=""
+                                    android:textColor="@color/black"
+                                    android:textSize="@dimen/padding20" />
+
+
+                            </LinearLayout>
+                        </LinearLayout>
+                        &lt;!&ndash; <LinearLayout
+                             android:layout_width="0dp"
+                             android:layout_height="match_parent"
+                             android:orientation="horizontal"
+                             android:layout_weight="5"
+                             android:gravity="center_horizontal|center_vertical">
+
+                             <ImageView
+                                 android:src="@drawable/pending_img"
+                                 android:layout_width="wrap_content"
+                                 android:layout_height="wrap_content"
+                                 android:layout_gravity="center"
+                                 android:layout_marginRight="@dimen/padding10"
+                                 android:scaleType="centerCrop" />
+                             <LinearLayout
+                                 android:layout_width="wrap_content"
+                                 android:layout_height="wrap_content"
+                                 android:layout_gravity="center"
+                                 android:orientation="vertical">
+
+                                 <TextView
+
+                                     android:layout_width="wrap_content"
+                                     android:layout_height="wrap_content"
+                                     android:layout_alignParentBottom="true"
+                                     android:layout_centerInParent="true"
+                                     android:gravity="center_horizontal"
+                                     android:text="Pending"
+                                     android:layout_marginBottom="@dimen/padding5"
+                                     android:textColor="@color/black"
+                                     android:textSize="@dimen/font_size15" />
+                                 <TextView
+                                     android:id="@+id/txttotal_ticket_raises_pending"
+                                     android:layout_width="wrap_content"
+                                     android:layout_height="wrap_content"
+                                     android:gravity="center"
+                                     android:layout_marginTop="@dimen/padding5"
+                                     android:text=""
+                                     android:textColor="@color/black"
+                                     android:textSize="@dimen/padding20" />
+                             </LinearLayout>
+                         </LinearLayout>&ndash;&gt;
+                    </LinearLayout>
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>-->
+
+
+        </LinearLayout>
+        <!--<LinearLayout
+            android:id="@+id/rc_task_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:weightSum="10">
+            &lt;!&ndash; po task&ndash;&gt;
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:background="@android:color/holo_blue_light"
+                android:layout_margin="1dp"
+                android:weightSum="10"
+                android:orientation="horizontal"
+                android:padding="1dp">
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:layout_weight="7.5"
+                    android:paddingLeft="@dimen/padding7"
+                    android:paddingTop="@dimen/padding7"
+                    android:layout_alignParentLeft="true"
+                    >
+
+                    <TextView
+                        android:id="@+id/txtrcMenu"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentBottom="true"
+                        android:layout_centerInParent="true"
+                        android:gravity="center_horizontal"
+                        android:text=""
+                        android:textColor="@color/colorWhite"
+                        android:textSize="@dimen/font_size23" />
+                    <TextView
+
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="Take an action Approve/Reject"
+                        android:textColor="@color/colorWhite"
+                        android:textSize="@dimen/padding10" />
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <TextView
+
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:gravity="left"
+                            android:layout_gravity="left|center_vertical"
+                            android:text=" RC COUNT:       "
+                            android:textColor="@color/colorWhite"
+                            android:textSize="@dimen/font_size18" />
+                        <TextView
+                            android:id="@+id/txtrcCount"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:gravity="left"
+                            android:layout_gravity="left|center_vertical"
+                            android:text="0"
+                            android:textColor="@color/colorWhite"
+                            android:textSize="@dimen/font_size25" />
+                    </LinearLayout>
+
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:layout_weight="2.5"
+                    android:gravity="center_horizontal|center_vertical">
+
+                    <ImageView
+
+                        android:src="@drawable/pending_icon"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:scaleType="centerCrop"
+                        />
+                </LinearLayout>
+
+            </LinearLayout>
+
+
+        </LinearLayout>-->
+        <LinearLayout
+            android:id="@+id/layout_nodata_found"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="@dimen/activity_horizontal_margin"
+            android:layout_centerInParent="false"
+            android:visibility="gone"
+            android:gravity="center_horizontal">
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/error_img"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/font_size19"
+                android:gravity="center"
+                android:layout_marginTop="@dimen/font_size16"
+                android:text="@string/notask"/>
+        </LinearLayout>
+    </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+</LinearLayout>

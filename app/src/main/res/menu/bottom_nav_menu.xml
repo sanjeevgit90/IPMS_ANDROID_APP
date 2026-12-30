@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+   <!-- <item
+        android:id="@+id/graphFragment2"
+        android:icon="@drawable/ic_dashboard_black_24dp"
+        android:title="@string/title_dashboard"
+        />-->
+
+    <item
+        android:id="@+id/navigation_home"
+        android:icon="@drawable/ic_baseline_dashboard_24"
+        android:title="@string/title_dashboard" />
+    <item
+        android:id="@+id/POApprovalTasklFragment"
+        android:icon="@drawable/ic_baseline_format_list_bulleted_24"
+        android:title="PO Task List" />
+
+    <item
+        android:id="@+id/POPeriodicReportFragment"
+        android:icon="@drawable/ic_assessment_books_black_24dp"
+        android:title="PO Periodic Report" />
+    <item
+        android:id="@+id/profileViewFragment"
+        android:icon="@drawable/ic_account_profile_36dp"
+        android:title="Profile" />
+    <!--<item
+        android:id="@+id/navigation_search_emp"
+        android:icon="@drawable/ic_history_black_24dp"
+        android:title="@string/title_search_emp" />-->
+
+
+    <!--<item
+        android:id="@+id/navigation_help"
+        android:icon="@drawable/ic_scanner_24"
+        android:title="QRCODE"
+        />-->
+   <!-- <item
+        android:id="@+id/firebaseRealTimeFragment"
+        android:icon="@drawable/ic_my_location_black_24dp"
+        android:title="MAP"
+        />
+-->
+   <!-- <item
+        android:id="@+id/qiestionnairePageFragment"
+        android:icon="@drawable/ic_assessment_books_black_24dp"
+        android:title="ASSESSMENT TEST" />
+
+    <item
+        android:id="@+id/saftyGuidelineFragment"
+        android:icon="@drawable/ic_history_black_24dp"
+        android:title="SAFTY GUIDELINE" />-->
+
+</menu>

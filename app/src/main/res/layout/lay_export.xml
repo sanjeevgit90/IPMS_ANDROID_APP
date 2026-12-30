@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/layout_export"
+    android:visibility="gone"
+    android:padding="5dp">
+
+   <!-- <TextView
+        android:id="@+id/txtexport"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:drawableLeft="@drawable/ic_excel"
+        android:drawablePadding="@dimen/padding5"
+        android:paddingLeft="@dimen/padding5"
+        android:paddingRight="@dimen/padding5"
+        android:text="Export"
+        android:visibility="visible"
+        android:textColor="@color/FAB_Search_Icon"
+        android:textStyle="bold" />-->
+    <ImageView
+        android:id="@+id/txtexport"
+        android:layout_width="30dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_alignRight="@+id/title"
+
+        android:layout_marginRight="5dp"
+        app:srcCompat="@drawable/ic_excel"
+        />
+    <ImageView
+        android:id="@+id/txtexportpdf"
+        android:layout_width="30dp"
+        android:layout_height="wrap_content"
+        android:layout_alignRight="@+id/title"
+        android:layout_toLeftOf="@+id/txtexport"
+        android:layout_marginRight="5dp"
+        app:srcCompat="@drawable/ic__pdf_black_24dp"
+       />
+
+
+</RelativeLayout>
+

@@ -1,0 +1,669 @@
+<resources>
+    <string name="app_name">IPMS ERP</string>
+
+    <string name="default_notification_channel_id" translatable="false">fcm_default_channel</string>
+
+    <!-- Strings related to login -->
+    <string name="prompt_email">Email</string>
+    <string name="prompt_email1">Enter Email Id</string>
+    <string name="prompt_password">Enter Password</string>
+    <string name="new_password">Enter Confirm New Password</string>
+    <string name="enter_otp">Enter passcode</string>
+    <string name="error_confirm_password1">Confirm Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="error_otp_lenth">OTP should be greater than 6 charecter!</string>
+    <string name="error_new_pass">Enter New Password!</string>
+    <string name="error_new_pass_lenth">Password should be greater than 6 character!</string>
+    <string name="error_confirm_pass">Enter Confirm Password!</string>
+    <string name="error_confirm_pass_lenth">Password should be greater than 6 character!</string>
+
+    <string name="action_sign_in">Sign in or register</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="error_invalid_email">This email address is invalid</string>
+    <string name="error_invalid_password">This password is too short</string>
+    <string name="error_incorrect_password">This password is incorrect</string>
+    <string name="error_incorrect_password1">Enter password </string>
+    <string name="error_field_required">This field is required</string>
+    <string name="permission_rationale">"Contacts permissions are needed for providing email
+        completions."
+    </string>
+    <string name="contact_name"><![CDATA[<b> Your text </b>]]></string>
+    <string name="title_activity_main">MainActivity</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="star">*</string>
+    <!--PO Basic Details -->
+    <string name="Purchase_Order_No">Purchase Order No.</string>
+    <string name="Order_Number">Order Number</string>
+    <string name="RateContractNo">Rate Contract No.</string>
+    <string name="search_by_ticket">Search By Ticket Title</string>
+    <string name="search_by_ticketNo">Search By Ticket No.</string>
+    <string name="search_by_asset">Search By Asset Name.</string>
+    <string name="Order_Date">Order Date</string>
+    <string name="Make_PO_From">Make PO From</string>
+    <string name="Department">Department</string>
+    <string name="Project_Name">Project Name</string>
+    <string name="Order_type">Order Type</string>
+    <string name="Mode_Term_Of_Payment">Mode/Term Of Payment</string>
+    <string name="Dispatch_Through">Dispatch Through</string>
+    <string name="Currency">Currency</string>
+    <string name="Delivery_Term">Delivery Term</string>
+    <string name="Suppliers_Reference">Suppliers Reference</string>
+    <string name="Other_Reference">Other Reference</string>
+
+    <!-- PO Supplier & Purchaser Details -->
+    <string name="Supplier_name">Supplier Name</string>
+    <string name="Supplier_Address">Supplier Address</string>
+    <string name="Bill_from_state">Bill From State</string>
+    <string name="GST_NO">GST No.</string>
+    <string name="purchaser_Name">Purchaser Name</string>
+    <string name="Invoice_to_address">Invoice Address</string>
+    <string name="Bill_to_address">Bill To address</string>
+    <string name="Ship_to_address">Ship To address</string>
+    <string name="hsn">HSN/SAC</string>
+    <string name="Rate">Rate</string>
+    <string name="qty_uom">Qty(UOM)</string>
+    <string name="Amt">Amt</string>
+    <string name="Disc">Disc</string>
+    <string name="igst">IGST</string>
+    <string name="cgst">CGST</string>
+    <string name="sgst">SGST</string>
+    <string name="final_amt">Final Amt</string>
+
+    <!-- Asset Management-->
+    <string name="search_by_serialno">Search By Serial No</string>
+    <string name="search_by_tag">Search by Asset Tag/ IP Address</string>
+    <string name="search_by_city1">Search by City</string>
+    <string name="search_by_district">Search by District</string>
+    <string name="search_by_state">Search by State</string>
+    <string name="search_by_policestation">Search by Police Station</string>
+    <string name="search_by_uniqueId">Search by Unique Id</string>
+    <string name="search_by_Asset_Status">Search by Asset Status</string>
+
+    <!-- PO Task Master-->
+    <string name="PO_Status">PO Status</string>
+    <string name="Approval_Level">Approval Level</string>
+    <string name="Vendor">Vendor</string>
+    <string name="Project">Project</string>
+    <string name="Search_by_project">Search by Project</string>
+    <string name="Search_by_vender">Search by Vendor</string>
+    <string name="Search_by_org">Search by Organisation</string>
+    <string name="Search_by_Department">Search by Department</string>
+    <string name="From_Date">From Date</string>
+    <string name="To_Date">To Date</string>
+    <string name="workflow">Select WorkFlow</string>
+    <string name="Select_SubCategory">Select Sub Category</string>
+    <string name="Select_Category">Select Category</string>
+    <string name="Select_product">Select Product</string>
+    <string name="Order_date">Order Date</string>
+    <string name="contract_date">Contract Date</string>
+    <string name="create_date">Create Date</string>
+    <string name="year">-Select Year-</string>
+    <string name="month">-Select Month-</string>
+    <string name="ticket_created_date_time">Created Date Time</string>
+    <string name="resolved_Date">Select Resolved Date</string>
+    <string name="Problem_Identified_Category">Problem Identified Category</string>
+    <string name="usid">USID</string>
+    <string name="TicketResolutionDate">Ticket Resolution Date</string>
+    <string name="TicketClosedDateTime">Ticket Closed Date Time</string>
+    <string name="TotalTicketCloserTime">Total Ticket Closer Time</string>
+
+
+    <!-- ticket -->
+    <string name="Search_by_account_name">Search by account</string>
+    <string name="select_ticket_type">Select Ticket Type</string>
+    <string name="select_status">Select Status</string>
+    <string name="select_priority">Select Priority</string>
+    <string name="select_ticket_owner">Select Ticket Owner</string>
+    <string name="select_asset_Name">Select Asset Name</string>
+    <string name="select_vender">Select Vender Name</string>
+
+    <string name="ticket_title">Ticket Title</string>
+    <string name="asset_name">Asset Name</string>
+    <string name="ticket_type">Ticket Type</string>
+    <string name="status">Status</string>
+    <string name="priority">Priority</string>
+    <string name="Ticket_owner">Ticket Owner</string>
+    <string name="Ticket_no">Ticket Number</string>
+    <string name="assign_to">Assign To</string>
+    <string name="created_date">Created Date</string>
+    <string name="ticket_logged_date">Ticket Logged date</string>
+
+    <string name="vender_name">Vender Name</string>
+    <string name="escalatedOn">Escalated On</string>
+    <string name="Aging_since">Aging Since</string>
+
+    <!--prs -->
+    <string name="prs_No">PRS No.</string>
+    <string name="Issue_Cheque_To">Issue Cheque To</string>
+    <string name="Invoice_No">Invoice No.</string>
+    <string name="Approval_Status">Approval Status</string>
+
+    <string name="prs_Approval_Status">Prs Approval Status</string>
+
+    <!--Asset Location -->
+    <string name="unique_site_id">Unique Site Id</string>
+    <string name="district">District</string>
+    <string name="subcategory">Sub Category</string>
+
+
+    <!-- PO Terms & Conditions -->
+    <string name="Terms_Conditions">Terms &amp; Conditions</string>
+    <string name="IncludeAdditional_Terms_Conditions">Include Additional Terms &amp; Conditions?</string>
+
+    <!-- Volley Error Messages -->
+    <string name="technical_glitch">Unable to connect. Please try again later.</string>
+    <string name="volley_no_connection">No Internet Connection</string>
+    <string name="volley_no_internet">No Internet Connection</string>
+    <string name="cannot_connect">Cannot Connect</string>
+    <string name="tap_to_retry">Tap to retry</string>
+    <string name="retry">Retry</string>
+
+
+    <string name="alert_dialog_touch_id_message">Do you want to use your Fingerprint to Sign In ?</string>
+    <string name="alert_dialog_re_auth_message">You need to set up your fitness device once again to get your fitness information.</string>
+
+    <string name="alert_dialog_google_fit_message">Google Fit is not Installed, Do you want to install ?</string>
+
+    <string name="alert_dialog_yes">YES</string>
+    <string name="alert_dialog_no">NO</string>
+
+    <string name="city_wise_count">City Wise \n Count</string>
+    <string name="unique_siteid_wise_count">Unique SiteId \nWise Count</string>
+    <string name="category_wise_count">Categoty Wise Count</string>
+    <string name="sub_category_wise_count">Sub Category \nWise Count</string>
+    <string name="city_subcategory_wise_count">City &amp; Sub-category \nWise Count</string>
+    <string name="Unique_SiteId_subcategory_wise_count">Unique SiteId &amp; Sub-category \nWise Count</string>
+    <string name="Account_wise_count">Account \nWise Count</string>
+    <string name="hint_CITY_wise_">CITY</string>
+    <string name="hint_LOCATION_wise_">LOCATION</string>
+    <string name="hint_CATEGORY_wise_">CATEGORY</string>
+    <string name="hint_SUBCATEGORY_wise_">SUBCATEGORY</string>
+    <string name="hint_CITYSUBCATEGORY_wise_">CITYSUBCATEGORY</string>
+    <string name="hint_LOCATIONSUBCATEGORY_wise_">LOCATIONSUBCATEGORY</string>
+    <string name="hint_ACCOUNT_wise_">ACCOUNT</string>
+    <!--radio sorting name-->
+    <string name="sortby_po_number">Po Number</string>
+    <string name="sortby_supp_name">Supplier Name</string>
+    <string name="sortby_purchaser_name">Purchaser Name</string>
+    <string name="sortby_total_value">Total Value</string>
+    <string name="sortby_aproval_status">Approval Status</string>
+    <string name="sortby_PO_status">PO Status</string>
+    <string name="sortby_Task_status">Task Status</string>
+    <string name="sortby_Department_Name">Department</string>
+    <string name="sortby_project">Project</string>
+    <string name="sortby_create_date">Create Date</string>
+    <string name="sortby_order_date">Order Date</string>
+    <string name="sortby_workflow">Workflow</string>
+    <string name="sortby_PO_amend">PO/RC/Amend</string>
+    <string name="sortby_RC">RC</string>
+    <string name="sortby_rc_number">Rate\nContract No</string>
+    <string name="sortby_contract_date">Contract Date</string>
+    <string name="sortby_rc_status">RC Status</string>
+
+    <string name="sortby_unique_site_id">Unique Site Id</string>
+    <string name="sortby_district">District</string>
+    <string name="sortby_sub_category">Sub-Category</string>
+
+
+    <string name="notask">NO TASK PENDING FOR \nAPPROVAL!!</string>
+    <!-- Ticket Master View -->
+    <string name="sortby_TicketNo">Ticket No</string>
+    <string name="sortby_ticket_title">Ticket Title</string>
+    <string name="sortby_assetName">Asset Name</string>
+    <string name="sortby_ticket_type">Ticket Type</string>
+    <string name="sortby_status">Status</string>
+    <string name="sortby_priority">Priority</string>
+    <string name="sortby_ticket_owner">Ticket Owner</string>
+    <string name="sortby_Assignedto">Assign To</string>
+    <string name="sortby_createDate">Create Date</string>
+    <!-- prs master -->
+    <string name="sortby_prsNo">PRS No</string>
+    <string name="sortby_IssueChequeTo">Issue\nCheque To.</string>
+    <string name="sortby_Invoice_No">Invoice No</string>
+
+    <!-- prs task -->
+    <string name="sortby_prsApproval">Prs Approval\nStatus</string>
+    <string name="sortby_ApprovalLevel">Approval Level</string>
+    <!-- Menu -->
+    <string name="sortby_displayname">Display Name</string>
+    <string name="sortby_menuname">Menu Name</string>
+
+    <!-- view WorkFlow Name-->
+    <string name="aproval_level_workflow">Approval level</string>
+    <string name="createOn_workflow">Create On</string>
+    <string name="aproval_reject_on_workflow">Approval/Reject On</string>
+    <string name="aproval_reject_by_workflow">Approval/Reject By</string>
+    <string name="status_workflow">Status</string>
+    <string name="remarks_workflow">Remarks</string>
+    <string name="WorkFlow_History_">WorkFlow\n History</string>
+    <string name="WorkFlow_vender_comparision">Vendor\n Comparison</string>
+
+    <!--Audit List name -->
+    <string name="updateon">Update On</string>
+    <string name="updateby">Update By</string>
+    <string name="operation">Operation</string>
+    <string name="category">Categoty</string>
+    <string name="policestation">Police Station</string>
+    <string name="assettag">Asset Tag</string>
+
+
+    <!-- vender comparision -->
+    <string name="customer_name">Customer Name</string>
+    <string name="amount">Amount</string>
+    <string name="payment_term">payment Term</string>
+    <string name="quality">Quality</string>
+    <string name="delivery_time">Delivery Time</string>
+    <string name="title_activity_podetail">PODetailActivity</string>
+
+    <string name="totalExcludingTaxes">Total Excluding Taxes</string>
+    <string name="search_by_parent_menu">Select Parent Menu</string>
+    <string name="error_displayname">Enter Display Name</string>
+    <string name="error_menuname">Enter Menu Name</string>
+    <string name="error_menuorder">Enter Menu Order</string>
+    <string name="error_pageurl">Enter page Url</string>
+
+    <string name="error_orgname">Enter Organization Name</string>
+
+    <string name="error_directorname">Enter Director Name</string>
+    <string name="error_panno">Enter PAN No.</string>
+
+    <string name="error_tanno">Enter TAN No.</string>
+
+
+    TextView edt_orgname = (TextView) dialog.findViewById(R.id.edt_orgname);
+    TextView edt_country = (TextView) dialog.findViewById(R.id.edt_country);
+    TextView edt_directorname = (TextView) dialog.findViewById(R.id.edt_directorname);
+    TextView edt_panno = (TextView) dialog.findViewById(R.id.edt_panno);
+    TextView edt_address = (TextView) dialog.findViewById(R.id.edt_address);
+    TextView edt_tanno = (TextView) dialog.findViewById(R.id.edt_tanno);
+
+
+    <string-array name="sports_array">
+        <item>Shuttle Badminton</item>
+        <item>Tennis</item>
+        <item>Table Tennis</item>
+        <item>Basket Ball</item>
+        <item>Foot Ball</item>
+        <item>Volley Ball</item>
+        <item>Hockey</item>
+        <item>Swimming</item>
+    </string-array>
+
+    <!-- close -->
+    <string name="input_placeholder">Write a message</string>
+
+    <string name="places_api_key">AIzaSyCjYDk9eQFRlkaONU9rsFRYTKAdbGPNCBc</string><!--AIzaSyAbr2b9_T88G5aMtfuMT6_Tm6cGIvC18gY-->
+    <!--<string name="places_api_key">AIzaSyDJK1GlkX3MUxjK7U5Ph9EQu960MhvXfOs</string> --><!--without restrict-->
+
+    <!--hospital list strings-->
+    <string name="location">Select location </string>
+    <string name="location_in_city">Select location in City</string>
+
+    <string name="get_data_msg">"click again to load data in dropdown!"</string>
+    <string name="excelmsg">Do you want to View Report in Excelsheet ?</string>
+    <string name="pdfmsg">Do you want to View Report in PDF ?</string>
+
+    <string name="team_leader_state">Team Leader State </string>
+    <string name="team_leader_district">Team Leader District </string>
+
+    <string name="patient_state">State *</string>
+    <string name="patient_district">District *</string>
+    <string name="leave_reg_page_msg">Do you want to exit from registration ? </string>
+    <string name="searchfirstName">Search Name</string>
+    <string name="searchlastName">Search Last Name</string>
+    <string name="search_designnation">Search by Designation</string>
+    <string name="search_department">Search by Department</string>
+    <string name="search_role">Search by Role</string>
+    <string name="search_organization">Search by Organization</string>
+    <string name="search_empcode">Search by Employee code</string>
+    <string name="search_mobileno">Search Mobile NO</string>
+    <string name="search_email">Search by Email</string>
+    <string name="rolename">Role Name</string>
+
+    <string name="sortby_username">userName</string>
+    <string name="sortby_dept">Department</string>
+    <string name="sortby_designation">Designation</string>
+    <string name="sortby_firstname"> Name</string>
+
+
+    <!---traveller history-->
+    <string name="travellingStartDate">Select Traveller Start Date</string>
+    <string name="travellerArrivalDate">Select Traveller Arrival Date</string>
+    <string name="rravellingDestination">Select Travelling Destination</string>
+    <string name="travellerCountryOfOrgin">Select Traveller Country OfOrgin</string>
+    <string name="travellerBodyTemp">Enter Traveller BodyTemp</string>
+
+    <!--radio sorting name-->
+    <string name="sortby_travellerArrivalDate">Traveller ArrivalDate</string>
+    <string name="sortby_travellingDestination">Travelling Destination</string>
+    <string name="sortby_travellerCountryOfOrgin">Traveller CountryOf Orgin</string>
+    <string name="sortby_ravellerBodyTemp">Traveller BodyTemp</string>
+
+    <!--radio sorting name-->
+    <string name="sortby_name">Name</string>
+    <string name="sortby_date">Date</string>
+
+
+    <string name="error_body_temp">Enter Body Temp.</string>
+    <string name="title_safty_guideline">SAFTY GUIDELINE</string>
+    <string name="title_search_emp">SEARCH EMPLOYEE</string>
+    <string name="title_patient_tracking_map">PATIENT TRACKING MAP</string>
+
+    <!--member details-->
+    <string name="error_membername">Enter Name</string>
+    <string name="error_memberrelationship">Enter Relationship</string>
+    <string name="error_memberContact">Enter Contact Number</string>
+    <!--save patient  details error-->
+    <string name="error_fistname">Enter First Name </string>
+    <string name="error_lastname">Enter Last Name </string>
+    <string name="error_gender">Select Gender  </string>
+    <string name="error_blood_group">Enter Blood Group </string>
+    <string name="error_dob">Select Date of Birth </string>
+    <string name="error_emergency_number">Enter Emergency Contact Number </string>
+    <string name="error_emergency_contact_name">Enter Emergency Contact Name </string>
+    <string name="error__contact_name">Enter Contact Name </string>
+    <string name="error__contact_number">Enter Mobile Number</string>
+    <string name="error_address">Enter Address</string>
+    <string name="error_country">Enter Country</string>
+    <string name="error_dept">Enter Department</string>
+    <string name="error_doj">Select Date of Joining</string>
+    <string name="error_designation">Enter Designation</string>
+    <string name="error_empcode">Enter Employee Code</string>
+    <string name="error_confirmed">Select Emp Confirmed </string>
+    <string name="error_manager">Select Manager</string>
+    <string name="error_organization">Select Organization</string>
+    <string name="error_officelocation">Select Office Location</string>
+    <string name="error_role">Enter Role </string>
+    <string name="error_relative_contact_number">Enter Relative Contact Number</string>
+    <string name="error_emergency_contact_number">Enter Emergency Contact Number </string>
+    <string name="error_patient_occupation">Select Patient Occupation </string>
+    <string name="error_patient_economic_classification">Select Patient Economic classification  </string>
+    <string name="error_patient_medical_history">Enter Patient Medical History </string>
+    <string name="error_patient_family_count">Enter Patient Family Count </string>
+    <string name="error_patientquarantine_level">Select Quarantine level </string>
+
+    <string name="error_addressStreet">Enter Address Street </string>
+    <string name="error_addressLocality">Enter Address Locality </string>
+    <string name="error_edt_addressCity">Enter Address City</string>
+    <string name="error_addressPincode">Enter Address Pincode </string>
+    <string name="error_QuarantineLocationLat">Enter QuarantineLocation Lat </string>
+    <string name="error_quarantineLocationLong">Enter quarantineLocation Long </string>
+
+
+    <!--save traveller details error-->
+    <string name="error_travellername">Enter Traveller Name </string>
+    <string name="error_travellersource">Enter Traveller Source </string>
+    <string name="error_travellerdestination">Enter Traveller Destination </string>
+    <string name="error_travellercountryorigin">Enter Traveller Country Origin </string>
+    <string name="error_travellerage">Enter Traveller Age </string>
+    <string name="error_traveller_medical_history">Enter Traveller Medical History </string>
+    <string name="error_travellerfamily_count">Enter Traveller Family Count </string>
+    <string name="error_travellerAddress">Enter Traveller Address </string>
+    <string name="error_travellerstartDate">Enter Traveller Start date </string>
+    <string name="error_travellerArrivaldate">Enter Traveller Arrival Date </string>
+
+    <!--Scanner string-->
+    <string name="toggle_flash">Flash</string>
+    <string name="flash_on">Flash [ON]</string>
+    <string name="flash_off">Flash [OFF]</string>
+    <string name="auto_focus_on">Auto Focus [ON]</string>
+    <string name="auto_focus_off">Auto Focus [OFF]</string>
+    <string name="formats">Formats</string>
+    <string name="choose_formats">Choose Formats</string>
+    <string name="select_camera">Select a Camera</string>
+    <string name="ok_button">OK</string>
+    <string name="cancel_button">Cancel</string>
+    <bool name="cameraPreviewShouldFillView">true</bool>
+    <string name="title_activity_main2">Main2Activity</string>
+    <string name="title_home">HOME</string>
+    <string name="title_dashboard">DASHBOARD</string>
+    <string name="title_notifications">Notifications</string>
+    <string name="title_pnr_history">TRAVEL HISTORY</string>
+    <string name="title_scanner_details">PNR DETAILS</string>
+    <string name="title_rcord_temp">RECORD TEMP.</string>
+    <string name="title_hospitallist">HOSPITAL LIST</string>
+    <string name="title_bargraph">BAR CHART</string>
+    <string name="title_line_chart">LINE CHART</string>
+    <string name="title_traveller_graph">DASHBOARD</string>
+    <string name="nice_html">
+<![CDATA[
+<p>This is a html-formatted string with <b>bold</b> and <i>italic</i> text</p>
+<p>This is another paragraph of the same string.</p>
+]]>
+</string>
+
+
+    <string name="title_activity_maps">Map</string>
+
+
+    <!-- title for error alerts. -->
+    <string name="error_alert_title" translatable="false">Uh-Oh!</string>
+    <!-- message to show for error alerts when location origin is malformed. -->
+    <string name="error_alert_message_invalid_origin" translatable="false">Unable to parse Location Origin. Expected format: "33, 128"</string>
+    <!-- message to show for error alerts when location bias or restriction is malformed. -->
+    <string name="error_alert_message_invalid_bounds" translatable="false">Unable to parse Location Bias or Location Restriction. Expected format: "33, 128"</string>
+    <!-- message to show for error alerts when a photo size field is malformed. -->
+    <string name="error_alert_message_invalid_photo_size" translatable="false">Unable to parse Photo size. Expected format is integers</string>
+
+    <string name="error_api_key" translatable="false">No API key defined in gradle.properties</string>
+
+
+    <!-- Text for raw results checkbox. When checked raw return values will be displayed. -->
+    <string name="display_raw_results" translatable="false">Display raw results?</string>
+
+
+    <!-- MAIN ACTIVITY -->
+
+    <!-- Label for spinner/chooser for color themes. -->
+    <string name="theme_spinner_text" translatable="false">Choose a color theme…</string>
+
+    <!-- Button for launching autocomplete test activity. -->
+    <string name="autocomplete_button" translatable="false">Autocomplete</string>
+
+    <!-- Button for launching place and photo test activity. -->
+    <string name="place_and_photo_button" translatable="false">Place and Photo</string>
+
+    <!-- Button for launching current place test activity. -->
+    <string name="current_place_button" translatable="false">Current Place</string>
+
+
+    <!-- AUTOCOMPLETE -->
+
+    <!-- Hint for the autocomplete widget's initial query and autocomplete prediction's query field. -->
+    <string name="autocomplete_query_hint" translatable="false">(Initial) Query</string>
+
+    <!-- Hint for the autocomplete widget's query field. -->
+    <string name="autocomplete_hint_hint" translatable="false">Hint</string>
+
+    <!-- Hint for the autocomplete prediction's and widget's countries field. -->
+    <string name="autocomplete_country_hint" translatable="false">Countries (e.g CH, US, RO)</string>
+
+    <!-- Hint Text for the autocomplete prediction's and widget's type filter field. -->
+    <string name="autocomplete_type_filter" translatable="false">Type Filter</string>
+
+    <!-- Label for the autocomplete prediction's and widget's location origin field. -->
+    <string name="autocomplete_location_origin_label" translatable="false">Location Origin (format: -33.2, 128.2)</string>
+
+    <!-- Label for the autocomplete prediction's and widget's location bias related fields. -->
+    <string name="autocomplete_location_bias_label" translatable="false">Location Bias (format: -33.2, 128.2)</string>
+
+    <!-- Label for the autocomplete prediction's and widget's location restriction related fields. -->
+    <string name="autocomplete_location_restriction_label" translatable="false">Location Restriction (format: -33.2, 128.2)</string>
+
+    <!-- Hint for the autocomplete prediction's and widget's location origin field. -->
+    <string name="autocomplete_location_origin_hint" translatable="false">Origin (lat, lng)</string>
+
+    <!-- Hint for the autocomplete prediction's and widget's location southwest field. -->
+    <string name="autocomplete_location_south_west_hint" translatable="false">South West (lat, lng)</string>
+
+    <!-- Hint for the autocomplete prediction's and widget's location northeast field. -->
+    <string name="autocomplete_location_north_east_hint" translatable="false">North East (lat, lng)</string>
+
+
+    <!-- Text for enabling autocomplete prediction's and widget's type filter field. -->
+    <string name="autocomplete_use_type_filter" translatable="false">Use TypeFilter?</string>
+
+    <!-- Text for enabling autocomplete prediction's use of session tokens. -->
+    <string name="autocomplete_use_session_token" translatable="false">(Predictions-only) Use session token?</string>
+
+    <!-- Text for autocomplete activity mode (overlay or fullscreen) checkbox. -->
+    <string name="autocomplete_activity_overlay_mode" translatable="false">Overlay mode?</string>
+
+    <!-- Text for the autocomplete support fragment section label. -->
+    <string name="autocomplete_support_fragment_text_label" translatable="false">Autocomplete Support Fragment:</string>
+
+    <!-- Text for the autocomplete fragment section label. -->
+    <string name="autocomplete_fragment_text_label" translatable="false">Autocomplete Fragment:</string>
+
+    <!-- Text for the autocomplete support fragment update button. -->
+    <string name="autocomplete_support_fragment_update_button" translatable="false">Update Support Fragment</string>
+
+    <!-- Text for the autocomplete fragment update button. -->
+    <string name="autocomplete_fragment_update_button" translatable="false">Update Fragment</string>
+
+    <!-- Text for starting the autocomplete activity button. -->
+    <string name="autocomplete_activity_button" translatable="false">Open Activity</string>
+
+    <!-- Text for the fetch autocomplete predictions submit button. -->
+    <string name="fetch_autocomplete_predictions_button" translatable="false">Fetch Predictions</string>
+
+
+    <!-- FETCH PLACE AND PHOTO -->
+
+    <!-- Hint for the place ID field. -->
+    <string name="place_id_field_hint" translatable="false">Enter place ID</string>
+
+    <!-- Text for the fetch place and photo button. -->
+    <string name="fetch_photo_checkbox" translatable="false">Also fetch photo?</string>
+
+    <!-- Hint for the fetch photo max width field. -->
+    <string name="photo_max_width_hint" translatable="false">Photo Max Width</string>
+
+    <!-- Text for the fetch photo max height field. -->
+    <string name="photo_max_height_hint" translatable="false">Photo Max Height</string>
+
+    <!-- Text for the fetch place and photo button. -->
+    <string name="use_custom_photo_reference" translatable="false">Use custom Photo Reference?</string>
+
+    <!-- Text for the fetch place and photo button. -->
+    <string name="custom_photo_reference_hint" translatable="false">Custom Photo Reference</string>
+
+    <!-- Text for checkbox to set custom list of Place Fields. -->
+    <string name="use_custom_fields" translatable="false">Manually set Place Fields?</string>
+
+    <!-- Text for the fetch place and photo button. -->
+    <string name="fetch_place_and_photo_button" translatable="false">Fetch Place and Photo</string>
+
+
+    <!-- FIND CURRENT PLACE -->
+
+    <!-- Text for the find current place submit button. -->
+    <string name="find_current_place_button" translatable="false">Find Current Place</string>
+
+
+    <!--MP chart-->
+    <string name="viewGithub">View on GitHub</string>
+    <string name="reportProblem">Problem Report</string>
+    <string name="viewWebsite">Developer Website</string>
+    <string name="actionSave">Save to Gallery</string>
+
+    <string name="animateX">Animate X</string>
+    <string name="animateY">Animate Y</string>
+    <string name="animateXY">Animate XY</string>
+
+    <string name="actionToggleValues">Toggle Values</string>
+    <string name="actionToggleYValues">Toggle Y-Values</string>
+    <string name="actionToggleXValues">Toggle X-Values</string>
+
+    <string name="actionToggleIcons">Toggle Icons</string>
+    <string name="actionToggleHighlight">Toggle Highlight</string>
+    <string name="actionTogglePinch">Toggle PinchZoom</string>
+    <string name="actionToggleAutoScale">Toggle Auto Scale</string>
+
+    <string name="actionToggleLineValues">Toggle Line Values</string>
+    <string name="actionToggleBarValues">Toggle Bar Values</string>
+    <string name="actionToggleBarBorders">Toggle Bar Borders</string>
+    <string name="actionToggleFilled">Toggle Filled</string>
+    <string name="actionToggleCircles">Toggle Circles</string>
+    <string name="actionToggleCandleShadow">Toggle Shadow Color</string>
+
+    <string name="actionToggleCubic">Toggle Cubic</string>
+    <string name="actionToggleStepped">Toggle Stepped</string>
+    <string name="actionToggleHorizontalCubic">Toggle Horizontal Cubic</string>
+
+    <string name="actionAddEntry">Add Entry</string>
+    <string name="actionFeedMultiple">Add Multiple</string>
+    <string name="actionRemoveEntry">Remove Entry</string>
+    <string name="actionAddDataSet">Add Data Set</string>
+    <string name="actionRemoveDataSet">Remove Data Set</string>
+    <string name="actionClearChart">Clear chart</string>
+
+    <string name="actionTogglePercent">Toggle Percent</string>
+    <string name="actionToggleMinAngles">Toggle Minimum Angles</string>
+    <string name="actionToggleHole">Toggle Hole</string>
+    <string name="actionToggleCurvedSlices">Toggle Curved Slices</string>
+    <string name="actionDrawCenterText">Draw Center Text</string>
+    <string name="actionToggleHighlightCircle">Toggle Highlight Circle</string>
+    <string name="actionToggleRotation">Toggle Rotation</string>
+    <string name="actionToggleSpin">Spin Animation</string>
+
+    <string name="dash">-</string>
+    <string name="scrollViewStart">START OF SCROLLVIEW</string>
+    <string name="scrollViewEnd">END OF SCROLLVIEW</string>
+
+
+    <string name="app_update_default_title">App Update</string>
+    <string name="app_update_default_description">Looks like you have an older\nversion of the app.\nPlease update to get latest\nfeatures and best experience.</string>
+    <string name="app_update_positive_text">UPDATE NOW</string>
+
+<!--    Ticket Master Add Ticket-->
+    <string name="ticket_owner">Ticket Owner *</string>
+    <string name="add_ticket_type">Ticket Type *</string>
+    <string name="add_priority">Priority *</string>
+    <string name="ticket_logged_by">Ticket Logged By *</string>
+    <string name="mode">Mode *</string>
+    <string name="add_email">Email Id</string>
+    <string name="phone_no">Phone No</string>
+    <string name="ticket_creation_date">Ticket Creation Date Time *</string>
+    <string name="sla_resolution_date">SLA Resolution Date Time</string>
+    <string name="assigned_to">Assigned To</string>
+    <string name="contact_mail">Contact Mail</string>
+    <string name="mobile">Mobile No</string>
+    <string name="add_status">Status *</string>
+    <string name="ticket_closed_time">Ticket Closed Time</string>
+    <string name="ticket_category">Ticket Category *</string>
+    <string name="add_subcategory">Subcategory *</string>
+    <string name="department">Department</string>
+    <string name="classification">Classification</string>
+    <string name="problem_identified">Problem Identified *</string>
+
+    <string name="ticket_title_error">Select Ticket Title</string>
+    <string name="account_error">Select Account Name</string>
+    <string name="state_error">Select State Name</string>
+    <string name="district_error">Select District Name</string>
+    <string name="unique_error">Select Unique Site Id</string>
+    <string name="asset_error">Select Asset Name</string>
+    <string name="problem_error">Select Problem Report</string>
+
+    <string name="ticket_owner_error">Select Ticket Owner</string>
+    <string name="ticket_type_error">Select Ticket Type</string>
+    <string name="priority_error">Select Priority</string>
+    <string name="ticket_logby_error">Select Ticket Logged By</string>
+    <string name="mode_error">Select Mode</string>
+    <string name="ticket_date_error">Select Ticket Created Date</string>
+    <string name="assignTo_error">Select Assign To</string>
+    <string name="status_error">Select Status</string>
+    <string name="ticket_category_error">Select Category</string>
+    <string name="ticket_subCategory_error">Select Ticket Sub Category</string>
+    <string name="problem_identified_error">Select Problem Identified</string>
+    <string name="title_activity_vehicle_detail">VehicleDetailActivity</string>
+
+</resources>

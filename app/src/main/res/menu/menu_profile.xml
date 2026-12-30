@@ -1,0 +1,33 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+
+    tools:context="com.aurionpro.gsg_ipms.ui.home.ui.MainActivity">
+    <item
+        android:id="@+id/action_logout"
+        android:orderInCategory="100"
+        android:title="Logout"
+        android:icon="@drawable/ic_logout_icon_red"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_change_password"
+        android:orderInCategory="90"
+        android:title="Change password"
+        android:icon="@drawable/ic_change_password"
+        app:showAsAction="never" />
+   <!-- <item
+        android:id="@+id/action_edit"
+        android:orderInCategory="100"
+        android:title="Logout"
+        android:icon="@drawable/ic_exit_to_app_black_24dp"
+        app:showAsAction="never" />-->
+
+    <item
+        android:id="@+id/action_edit"
+        android:checkable="true"
+        android:title="Edit Profile"
+        android:orderInCategory="80"
+        android:icon="@drawable/ic_edit_red"
+        app:showAsAction="never"/>
+</menu>

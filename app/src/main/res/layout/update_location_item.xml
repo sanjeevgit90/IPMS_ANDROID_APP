@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_margin="@dimen/padding10"
+    app:cardCornerRadius="@dimen/padding5"
+    android:scrollbars="vertical">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/colorWhite"
+        android:layout_marginRight="@dimen/padding5"
+        android:layout_marginLeft="@dimen/padding5"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="@dimen/padding5"
+            android:weightSum="100">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="center"
+                android:layout_weight="50">
+
+                <TextView
+                    android:id="@+id/lbl_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:layout_alignParentLeft="true"
+                    android:text="Name : "
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/font_size13" />
+                <TextView
+                    android:id="@+id/txt_name"
+                    android:layout_width="wrap_content"
+                    android:layout_alignParentLeft="true"
+                    android:layout_below="@+id/lbl_name"
+                    android:layout_height="wrap_content"
+                    android:text="gfdgdfgfdg"
+                    android:textColor="@color/menu_gray"
+                    android:textSize="@dimen/font_size13" />
+               <!-- <TextView
+                    android:id="@+id/txt_airline_code"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="PNR"
+                    android:layout_alignParentLeft="true"
+                    android:textColor="@color/colorBlue"
+                    android:textSize="@dimen/font_size13"
+                    />-->
+                <!--<LinearLayout
+                    android:layout_below="@+id/txt_airline_code"
+                    android:layout_alignParentLeft="true"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+
+                </LinearLayout>-->
+                <TextView
+                    android:id="@+id/lbl_latitude"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Latitude"
+                    android:layout_alignParentRight="true"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/font_size13"
+                     />
+                <TextView
+                    android:id="@+id/txt_latitude"
+                    android:layout_width="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:layout_below="@+id/lbl_latitude"
+                    android:layout_height="wrap_content"
+                    android:text="gfdgdfgfdg"
+                    android:textColor="@color/menu_gray"
+                    android:textSize="@dimen/font_size13" />
+            </RelativeLayout>
+        </LinearLayout>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginBottom="@dimen/padding1"
+            android:layout_marginTop="@dimen/padding1"
+            android:layout_marginRight="@dimen/padding1"
+            android:layout_marginLeft="@dimen/padding1"
+
+            android:background="@drawable/dashed_borde"/>
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+
+            android:layout_gravity="center"
+            android:padding="@dimen/padding5">
+            <TextView
+                android:id="@+id/lbl_date"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Date"
+                android:layout_alignParentLeft="true"
+                android:textColor="@color/black"
+                android:textSize="@dimen/font_size13"
+                 />
+            <TextView
+                android:id="@+id/txt_date"
+                android:layout_width="wrap_content"
+                android:layout_alignParentLeft="true"
+                android:layout_below="@+id/lbl_date"
+                android:layout_height="wrap_content"
+                android:text="gfdgdfgfdg"
+                android:textColor="@color/menu_gray"
+                android:textSize="@dimen/font_size13" />
+
+            <TextView
+                android:id="@+id/lbl_longitude"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Longitude"
+                android:layout_alignParentRight="true"
+                android:textColor="@color/black"
+                android:textSize="@dimen/font_size13"
+                 />
+            <TextView
+                android:id="@+id/txt_longitude"
+                android:layout_width="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_below="@+id/lbl_longitude"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textColor="@color/menu_gray"
+                android:textSize="@dimen/font_size13" />
+
+        </RelativeLayout>
+      <!--  <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginBottom="@dimen/padding1"
+            android:layout_marginTop="@dimen/padding1"
+            android:layout_marginRight="@dimen/padding1"
+            android:layout_marginLeft="@dimen/padding1"
+            android:background="@drawable/dashed_borde"/>-->
+
+       <!-- <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+
+            android:layout_gravity="center"
+            android:padding="@dimen/padding5">
+            <TextView
+                android:id="@+id/lbl_traveller_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Passenger"
+                android:layout_alignParentLeft="true"
+                android:textColor="@color/black"
+                android:textSize="@dimen/font_size13"
+                 />
+            <TextView
+                android:id="@+id/txt_traveller_name"
+                android:layout_width="wrap_content"
+                android:layout_alignParentLeft="true"
+                android:layout_below="@+id/lbl_traveller_name"
+                android:layout_height="wrap_content"
+                android:text="gfdgdfgfdg"
+                android:textColor="@color/menu_gray"
+                android:textSize="@dimen/font_size13"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/lbl_pnr"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PNR No."
+                android:layout_alignParentRight="true"
+                android:textColor="@color/black"
+                android:textSize="@dimen/font_size13"
+                 />
+            <TextView
+                android:id="@+id/txt_pnr"
+                android:layout_width="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_below="@+id/lbl_pnr"
+                android:layout_height="wrap_content"
+                android:text="gfdgdfgfdg"
+                android:textColor="@color/menu_gray"
+                android:textSize="@dimen/font_size13" />
+
+        </RelativeLayout>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginBottom="@dimen/padding1"
+            android:layout_marginTop="@dimen/padding1"
+            android:layout_marginRight="@dimen/padding1"
+            android:layout_marginLeft="@dimen/padding1"
+            android:background="@drawable/dashed_borde"/>
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+
+            android:layout_gravity="center"
+            android:padding="@dimen/padding5">
+            <TextView
+                android:id="@+id/lbl_date"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Start Date"
+                android:layout_alignParentLeft="true"
+                android:textColor="@color/black"
+                android:textSize="@dimen/font_size13"
+                 />
+            <TextView
+                android:id="@+id/txt_date"
+                android:layout_width="wrap_content"
+                android:layout_alignParentLeft="true"
+                android:layout_below="@+id/lbl_date"
+                android:layout_height="wrap_content"
+                android:text="gfdgdfgfdg"
+                android:textColor="@color/menu_gray"
+                android:textSize="@dimen/font_size13" />
+
+            <TextView
+                android:id="@+id/lbl_body_temp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Body Temp."
+                android:layout_alignParentRight="true"
+                android:textColor="@color/black"
+                android:textSize="@dimen/font_size13"
+                 />
+            <TextView
+                android:id="@+id/txt_body_temp"
+                android:layout_width="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_below="@+id/lbl_body_temp"
+                android:layout_height="wrap_content"
+                android:text="gfdgdfgfdg"
+                android:textColor="@color/menu_gray"
+                android:textSize="@dimen/font_size13" />
+        </RelativeLayout>-->
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--<color name="colorPrimary"> #0452c7</color>&lt;!&ndash;#3F51B5&ndash;&gt;
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="colorAccent">#0452c7</color>&lt;!&ndash;#FF4081&ndash;&gt;-->
+    <color name="colorPrimary">#890a53</color>
+    <color name="colorPrimaryDark">#890a53</color>
+    <color name="colorAccent">#B027A9</color>
+
+    <!-- <color name="colorPrimary">#f5a414</color>
+     <color name="colorPrimaryDark">#FFC98307</color>
+     <color name="colorAccent">#FF4081</color>-->
+    <color name="tomato">#ff6347</color>
+    <color name="colorRed">#FFFF404A</color>
+    <color name="colorWhite">#FFFFFF</color>
+    <color name="colorLightgay">#EEEEEE</color>
+    <color name="edithighlightcolor">#d3ecfc</color>
+    <color name="black">#000000</color>
+    <color name="bluedark">#2039DD</color>
+    <color name="colorblusky">#0b4d9a</color>
+    <color name="colorgraysky">#d0d0d0</color>
+    <color name="colorblue">#0452c7</color>
+    <color name="redlight_top">#dc342a</color>
+    <color name="redlight_bottom">#d62d1d</color>
+    <color name="colorblue_top">#0452c7</color>
+    <color name="colorblue_bottom">#0b4bab</color>
+    <color name="colorsky_light">#FFCAF0F7</color>
+    <color name="orange_dark">#FFF27906</color>
+    <color name="blue_dash">#FF4486E9</color>
+    <color name="po_dash">#FFD4CE56</color>
+    <!--#2039DD-->
+    <color name="pm_brown">#DEB887</color>
+
+
+    <color name="header_orange">#b41137</color>
+    <color name="menu_orange">#f7b61d</color>
+    <color name="menu_blue">#1f9bf2</color>
+    <color name="menu_red">#890a53</color>
+    <color name="menu_green">#96c120</color>
+    <color name="menu_pink">#d82d9f</color>
+    <color name="menu_gray">#606060</color>
+    <color name="menu_light_green">#19d6a4</color>
+    <color name="menu_red_dark">#ec1940</color>
+    <color name="menu_purple">#ae2df8</color>
+
+    <color name="colorDivider">#e3e3e3</color>
+    <color name="secondary_color">#36bcb0</color>
+    <color name="tertiary_color">#e3e3e3</color>
+    <color name="text_color">#9B9B9B</color>
+    <color name="hint_color">#8C000000</color>
+    <color name="floating_label_color">#FFFFFF</color>
+    <color name="floating_hint_color">#99FFFFFF</color>
+    <color name="successful_toast_color">#4cb050</color>
+    <color name="bg_color">#4de3e3e3</color>
+
+    <color name="dashboard_steps_color">#CD4978</color>
+    <color name="dashboard_miles_color">@color/secondary_color</color>
+    <color name="dashboard_mins_color">#E19349</color>
+    <color name="dashboard_challenges_color">#8D99AE</color>
+    <color name="toast_bg">#AF3737</color>
+    <color name="overlay_color">#99000000</color>
+
+    <!-- clossed-->
+   <color name="primary_light">#C8E6C9</color>
+    <color name="primary_light700">#009688</color>
+
+    <color name="primary_text">#212121</color>
+    <color name="secondary_text">#757575</color>
+    <color name="icons">#FFFFFF</color>
+    <color name="divider">#BDBDBD</color>
+
+ <color name="color_d">#43d789</color>
+ <color name="colorPrimaryLight">#07d3cc</color>
+    <color name="whiteoff">#f3f3f3</color>
+    <color name="colorBlue">#0452c7</color>
+    <color name="color_pink">#a5036e</color>
+
+    <color name="bu_registration">#0272f1</color>
+    <color name="team_registration">#ec561b</color>
+    <color name="total_registration">#e2ab03</color>
+
+
+
+
+
+    <color name="menu_1">#ffff4444</color>
+    <color name="menu_2">#ffffbb33</color>
+    <color name="menu_3">#ffff8800</color>
+    <color name="menu_4">#ce7604</color>
+
+
+    <!-- scanner color-->
+    <color name="actionbar_opacity">#33000000</color>
+    <color name="bg_color_list">#4DD3D1D1</color>
+    <color name="highlight">#AB474141</color>
+    <color name="Header_Color_left">#890a53</color>
+    <color name="Header_Color_right">#b81234</color>
+    <color name="Button_Color_left">#890a53</color>
+    <color name="Button_Color_right">#b81234</color>
+    <color name="Sort_color">#b51136</color>
+    <color name="Filter_Color">#01019e</color>
+    <color name="PO_No_Color">#01019e</color>
+    <color name="NEW_text_color">#01de0b</color>
+    <color name="Purchase_order_text_color">#890a53</color>
+    <color name="Purchase_Order_border_color">#e7e7e7</color>
+
+    <color name="NEW_border_color">#d4ffd6</color>
+    <color name="Repeat_Text_color">#e2b002</color>
+    <color name="Repeat_border_color">#fdffc6</color>
+    <color name="FAB_Search_Icon">#b41137</color>
+    <color name="Footer_Color">#980d49</color>
+
+
+
+    <!--Header Color
+    left : #890a53 - Right:#b81234
+
+    Button Color
+    left : #890a53 - Right:#b81234
+
+    Sort color : #b51136
+
+    Filter Color : #01019e
+
+    PO No Color : #01019e
+
+    NEW text color :#01de0b
+
+    NEW border color :#d4ffd6
+    Purchase order text color :#890a53
+
+    Purchase Order border color :#e7e7e7
+
+    Repeat Text color :#e2b002
+
+    Repeat border color :#fdffc6
+
+    FAB Search Icon : #b41137
+
+    Footer Color: #980d49-->
+
+</resources>

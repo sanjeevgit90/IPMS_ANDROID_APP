@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.aurionpro.gsg_ipms.ui.home.ui.HomeFragment"
+        android:label="@string/title_dashboard"
+        tools:layout="@layout/fragment_home">
+
+        <action
+            android:id="@+id/action_navigation_home_to_POApprovalTasklFragment2"
+            app:destination="@id/POApprovalTasklFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_navigation_home_to_ticketPendingFragment"
+            app:destination="@id/ticketPendingFragment"
+
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/profileViewFragment"
+        android:name="com.aurionpro.gsg_ipms.ui.user_profile.ui.ProfileViewFragment"
+        android:label="My Profile" >
+        <action
+            android:id="@+id/action_profileViewFragment_to_userAddEditFragment"
+            app:destination="@id/userAddEditFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/purchaseOrderFragment"
+        android:name="com.aurionpro.gsg_ipms.ui.purchase_order.ui.PurchaseOrderFragment"
+        android:label="Purchase Order" />
+    <fragment
+        android:id="@+id/POApprovalTasklFragment"
+        android:name="com.aurionpro.gsg_ipms.ui.po_task.ui.POApprovalTasklFragment"
+        android:label="fragment_basic_detail"
+        tools:layout="@layout/fragment_basic_detail">
+        <argument
+            android:name="message"
+            app:argType="string" />
+        <argument
+            android:name="param1"
+            app:argType="string" />
+    </fragment>
+    <fragment
+        android:id="@+id/assetReportFragment"
+        android:name="com.aurionpro.gsg_ipms.ui.reports.asset_report.ui.AssetReportFragment"
+        android:label="ASSET REPORT" />
+    <fragment
+        android:id="@+id/cityWiseReportFragment"
+        android:name="com.aurionpro.gsg_ipms.ui.reports.city_wise_report.ui.CityWiseReportFragment"
+        android:label="CITY WISE ASSETS" />
+    <fragment
+        android:id="@+id/assetManagementFragment"
+        android:name="com.aurionpro.gsg_ipms.ui.asset_management.ui.AssetManagementFragment"
+        android:label="ASSET MANAGEMENT" />
+    <fragment
+        android:id="@+id/monthlyReportFragment"
+        android:name="com.aurionpro.gsg_ipms.ui.reports.monthly_payment_report.ui.MonthlyReportFragment"
+        android:label="MONTHLY PAYMENT REPORT" />
+    <fragment
+        android:id="@+id/POAprovalStatusReportDetailsFragment"
+        android:name="com.aurionpro.gsg_ipms.ui.reports.po_status_report.ui.POAprovalStatusReportDetailsFragment"
+        android:label="PURCHASE ORDER">
+        <argument
+            android:name="param1"
+            app:argType="string" />
+        <argument
+            android:name="param2"
+            app:argType="string" />
+
+    </fragment>
+    <fragment
+        android:id="@+id/POPeriodicReportFragment"
+        android:name="com.aurionpro.gsg_ipms.ui.reports.po_periodic_report.ui.POPeriodicReportFragment"
+        android:label="PO PERIODIC REPORT" />
+    <fragment
+        android:id="@+id/POStatusReportFragment"
+        android:name="com.aurionpro.gsg_ipms.ui.reports.po_status_report.ui.POStatusReportFragment"
+        android:label="PO STATUS REPORT">
+        <action
+            android:id="@+id/action_POStatusReportFragment_to_POAprovalStatusReportDetailsFragment"
+            app:destination="@id/POAprovalStatusReportDetailsFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/PRSMasterFragment"
+        android:name="com.aurionpro.gsg_ipms.ui.prs_master.ui.PRSMasterFragment"
+        android:label="PRSMasterFragment" />
+    <fragment
+        android:id="@+id/PRSTaskFragment"
+        android:name="com.aurionpro.gsg_ipms.ui.prs_task.ui.PRSTaskFragment"
+        android:label="PRSTaskFragment" />
+    <fragment
+        android:id="@+id/pendingPaymentReportFragment"
+        android:name="com.aurionpro.gsg_ipms.ui.reports.pending_payment_report.ui.PendingPaymentReportFragment"
+        android:label="PENDING PAYMENT REPORT" />
+    <fragment
+        android:id="@+id/rateContractFragment"
+        android:name="com.aurionpro.gsg_ipms.ui.rate_contract.ui.RateContractFragment"
+        android:label="RateContractFragment" />
+    <fragment
+        android:id="@+id/supplierWiseReportFragment"
+        android:name="com.aurionpro.gsg_ipms.ui.reports.supplier_wise_report.ui.SupplierWiseReportFragment"
+        android:label="SUPPLIER WISE REPORT" />
+    <fragment
+        android:id="@+id/ticketAgingFragment"
+        android:name="com.aurionpro.gsg_ipms.ui.reports.ticket_aging.ui.TicketAgingFragment"
+        android:label="TICKET AGEING REPORT" />
+    <fragment
+        android:id="@+id/ticketDetailsFragment"
+        android:name="com.aurionpro.gsg_ipms.ui.ticket_master.ui.TicketDetailsFragment"
+        android:label="TICKET MASTER">
+        <action
+            android:id="@+id/action_ticketDetailsFragment_to_addTicketFragment"
+            app:destination="@id/addTicketFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"
+            app:popUpTo="@id/ticketDetailsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/addTicketFragment"
+        android:name="com.aurionpro.gsg_ipms.ui.ticket_master.ui.AddTicketFragment"
+        android:label="ADD TICKET">
+        <!--        <action-->
+        <!--            android:id="@+id/action_addTicketFragment_to_ticketDetailsFragment"-->
+        <!--            app:destination="@id/ticketDetailsFragment" />-->
+    </fragment>
+    <fragment
+        android:id="@+id/ticketMISFragment"
+        android:name="com.aurionpro.gsg_ipms.ui.reports.ticket_aging.ui.TicketMISFragment"
+        android:label="TICKET MIS" />
+    <fragment
+        android:id="@+id/ticketPendingFragment"
+        android:name="com.aurionpro.gsg_ipms.ui.ticket_pending_task.ui.TicketPendingFragment"
+        android:label="TicketPendingFragment">
+        <argument
+            android:name="ticketNo"
+            app:argType="string" />
+        <argument
+            android:name="message"
+            app:argType="string" />
+    </fragment>
+    <fragment
+        android:id="@+id/notificationFragment"
+        android:name="com.aurionpro.gsg_ipms.reports.NotificationFragment"
+        android:label="NotificationFragment" />
+    <fragment
+        android:id="@+id/roleManagementFragment"
+        android:name="com.aurionpro.gsg_ipms.ui.role_mngmt.ui.RoleManagementFragment"
+        android:label="Role Management">
+        <action
+            android:id="@+id/action_roleManagementFragment_to_createRoleFragment"
+            app:destination="@id/createRoleFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+    <fragment
+        android:id="@+id/createRoleFragment"
+        android:name="com.aurionpro.gsg_ipms.ui.role_mngmt.ui.CreateRoleFragment"
+        android:label="CreateRoleFragment" />
+    <fragment
+        android:id="@+id/addUserFragment"
+        android:name="com.aurionpro.gsg_ipms.ui.user_profile.ui.AddUserFragment"
+        android:label="AddUserFragment" />
+    <fragment
+        android:id="@+id/userListFragment"
+        android:name="com.aurionpro.gsg_ipms.ui.user_profile.ui.UserListFragment"
+        android:label="UserListFragment" >
+        <action
+            android:id="@+id/action_userListFragment_to_addUserFragment"
+            app:destination="@id/addUserFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+    <fragment
+        android:id="@+id/searchEmpFragment"
+        android:name="com.aurionpro.gsg_ipms.ui.manage_user.ui.UserManagementFragment"
+        android:label="MANAGER USER">
+        <action
+            android:id="@+id/action_searchEmpFragment_to_userAddEditFragment"
+            app:destination="@id/userAddEditFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_searchEmpFragment_to_profileViewFragment"
+            app:destination="@id/profileViewFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+    <fragment
+        android:id="@+id/userAddEditFragment"
+        android:name="com.aurionpro.gsg_ipms.ui.manage_user.ui.UserAddEditFragment"
+        android:label="UserAddEditFragment" />
+    <fragment
+        android:id="@+id/menuMasterFragment"
+        android:name="com.aurionpro.gsg_ipms.ui.munu_mngmt.ui.MenuMasterFragment"
+        android:label="Menu Master" />
+    <fragment
+        android:id="@+id/organizationMasterFragment"
+        android:name="com.aurionpro.gsg_ipms.ui.org_mngmt.ui.OrganizationMasterFragment"
+        android:label="Organization Master" />
+    <fragment
+        android:id="@+id/POSummeryReportFragment"
+        android:name="com.aurionpro.gsg_ipms.reports.po_summary_report.ui.POSummeryReportFragment"
+        android:label="PO SUMMERY REPORT" />
+
+</navigation>

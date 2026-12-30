@@ -1,0 +1,65 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <dimen name="fab_margin">16dp</dimen>
+
+    <dimen name="activity_horizontal_margin">16dp</dimen>
+    <dimen name="activity_vertical_margin">16dp</dimen>
+    <dimen name="nav_header_vertical_spacing">8dp</dimen>
+    <dimen name="nav_header_height">185dp</dimen>
+    <dimen name="btn_margin">6dp</dimen>
+    <dimen name="font_size9">9sp</dimen>
+    <dimen name="font_size10">10sp</dimen>
+    <dimen name="font_size11">11sp</dimen>
+    <dimen name="font_size12">12sp</dimen>
+    <dimen name="font_size13">13sp</dimen>
+    <dimen name="font_size14">14sp</dimen>
+    <dimen name="font_size15">15sp</dimen>
+    <dimen name="font_size16">16sp</dimen>
+    <dimen name="font_size17">17sp</dimen>
+    <dimen name="font_size18">18sp</dimen>
+    <dimen name="font_size19">19sp</dimen>
+    <dimen name="font_size20">20sp</dimen>
+    <dimen name="font_size23">23sp</dimen>
+    <dimen name="font_size25">25sp</dimen>
+    <dimen name="font_size30">30sp</dimen>
+    <dimen name="padding30">30dp</dimen>
+    <dimen name="padding15">15dp</dimen>
+    <dimen name="padding12">12dp</dimen>
+    <dimen name="padding20">20dp</dimen>
+    <dimen name="padding25">25dp</dimen>
+    <dimen name="padding10">10dp</dimen>
+    <dimen name="padding1">1dp</dimen>
+    <dimen name="padding2">2dp</dimen>
+    <dimen name="padding3">3dp</dimen>
+    <dimen name="padding4">4dp</dimen>
+    <dimen name="padding5">5dp</dimen>
+    <dimen name="padding7">7dp</dimen>
+    <dimen name="padding9">9dp</dimen>
+    <dimen name="height_text">45dp</dimen>
+    <dimen name="width_btn">115dp</dimen>
+    <dimen name="width_btn1">100dp</dimen>
+    <dimen name="width_btn1_circle">80dp</dimen>
+    <dimen name="app_bar_height">180dp</dimen>
+    <dimen name="app_bar_height1">250dp</dimen>
+    <dimen name="text_margin">16dp</dimen>
+
+    <dimen name="image_width">110dp</dimen>
+    <dimen name="image_small_width">32dp</dimen>
+
+
+    <dimen name="spacing_large">4dp</dimen>
+    <dimen name="spacing_small">2dp</dimen>
+
+    <dimen name="design_bottom_navigation_text_size" tools:override="true">10sp</dimen>
+    <dimen name="design_bottom_navigation_active_text_size" tools:override="true">10sp</dimen>
+
+
+    <!-- Text Size. -->
+
+    <dimen name="xsmall_text">8sp</dimen>
+    <dimen name="small_text">10sp</dimen>
+    <dimen name="medium_text">12sp</dimen>
+    <dimen name="large_text">14sp</dimen>
+    <dimen name="xlarge_text">16sp</dimen>
+    <dimen name="xxlarge_text">18sp</dimen>
+    <dimen name="xxxlarge_text">20sp</dimen>
+</resources>
